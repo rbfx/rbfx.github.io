@@ -1,5 +1,7 @@
 var NAVTREEINDEX54 =
 {
+"class_urho3_d_1_1_particle_emitter.html#ac6aafcef2f47f3483001ef1818698f9f":[5,0,2,232,12],
+"class_urho3_d_1_1_particle_emitter.html#ac9641a720fde412731533bcf30347d45":[4,0,0,233,6],
 "class_urho3_d_1_1_particle_emitter.html#ac9641a720fde412731533bcf30347d45":[5,0,2,232,6],
 "class_urho3_d_1_1_particle_emitter.html#ad00b415243fa66d525c918e0a37f42f5":[4,0,0,233,8],
 "class_urho3_d_1_1_particle_emitter.html#ad00b415243fa66d525c918e0a37f42f5":[5,0,2,232,8],
@@ -247,7 +249,5 @@ var NAVTREEINDEX54 =
 "class_urho3_d_1_1_particle_graph_emitter.html#aed56df2407b73dcee3ad539dab531549":[5,0,2,432,13],
 "class_urho3_d_1_1_particle_graph_emitter.html#af0ac6a466c4bda3e274a4fc03b9c56e8":[4,0,0,433,29],
 "class_urho3_d_1_1_particle_graph_emitter.html#af0ac6a466c4bda3e274a4fc03b9c56e8":[5,0,2,432,29],
-"class_urho3_d_1_1_particle_graph_emitter.html#af66e818aff058da556d4b669f8847437":[4,0,0,433,35],
-"class_urho3_d_1_1_particle_graph_emitter.html#af66e818aff058da556d4b669f8847437":[5,0,2,432,35],
-"class_urho3_d_1_1_particle_graph_emitter.html#afd33c46956d3cf2fbf88d566b5a12834":[4,0,0,433,12]
+"class_urho3_d_1_1_particle_graph_emitter.html#af66e818aff058da556d4b669f8847437":[4,0,0,433,35]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX108 =
 {
+"struct_urho3_d_1_1_lightmap_geometry_baking_scene.html#a3ca00dcc8429257f1cdedb0c59ae631f":[5,0,2,117,2],
+"struct_urho3_d_1_1_lightmap_geometry_baking_scene.html#a5c2456109241247dc659849fc002df5c":[4,0,0,118,3],
 "struct_urho3_d_1_1_lightmap_geometry_baking_scene.html#a5c2456109241247dc659849fc002df5c":[5,0,2,117,3],
 "struct_urho3_d_1_1_lightmap_geometry_baking_scene.html#a687c0922ab04f876bcd1eeb175305ebc":[4,0,0,118,0],
 "struct_urho3_d_1_1_lightmap_geometry_baking_scene.html#a687c0922ab04f876bcd1eeb175305ebc":[5,0,2,117,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX108 =
 "struct_urho3_d_1_1_navigation_geometry_info.html#ae268c39f11a4082c07787f7cd6f83e2e":[5,0,2,395,1],
 "struct_urho3_d_1_1_navigation_path_point.html":[4,0,0,397],
 "struct_urho3_d_1_1_navigation_path_point.html":[5,0,2,396],
-"struct_urho3_d_1_1_navigation_path_point.html#a06946288e67c1990193f4637be138d8e":[4,0,0,397,2],
-"struct_urho3_d_1_1_navigation_path_point.html#a06946288e67c1990193f4637be138d8e":[5,0,2,396,2],
-"struct_urho3_d_1_1_navigation_path_point.html#a3c8d77ac8f9122158bcac0872627ec7e":[4,0,0,397,1]
+"struct_urho3_d_1_1_navigation_path_point.html#a06946288e67c1990193f4637be138d8e":[4,0,0,397,2]
 };

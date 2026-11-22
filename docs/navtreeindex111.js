@@ -1,5 +1,7 @@
 var NAVTREEINDEX111 =
 {
+"struct_urho3_d_1_1_render_pass_traits.html#a0436d54bd85016064fc084efb7257021":[5,0,2,547,0],
+"struct_urho3_d_1_1_render_pass_traits.html#a64f9962c97f1dd525826ab14784f59d9":[4,0,0,548,1],
 "struct_urho3_d_1_1_render_pass_traits.html#a64f9962c97f1dd525826ab14784f59d9":[5,0,2,547,1],
 "struct_urho3_d_1_1_render_pipeline_settings.html":[4,0,0,576],
 "struct_urho3_d_1_1_render_pipeline_settings.html":[5,0,2,575],
@@ -247,7 +249,5 @@ var NAVTREEINDEX111 =
 "struct_urho3_d_1_1_source_batch2_d.html#a7e62fd89cf3d21764c920864dd15d604":[5,0,2,796,1],
 "struct_urho3_d_1_1_source_batch2_d.html#a7fe5ed5d509e426813941c2f1b8f2841":[4,0,0,797,0],
 "struct_urho3_d_1_1_source_batch2_d.html#a7fe5ed5d509e426813941c2f1b8f2841":[5,0,2,796,0],
-"struct_urho3_d_1_1_source_batch2_d.html#a974baf67b6ec836b721fd079e7295676":[4,0,0,797,2],
-"struct_urho3_d_1_1_source_batch2_d.html#a974baf67b6ec836b721fd079e7295676":[5,0,2,796,2],
-"struct_urho3_d_1_1_source_batch2_d.html#abfb0950c4be7e5ac3700ba582901563b":[4,0,0,797,6]
+"struct_urho3_d_1_1_source_batch2_d.html#a974baf67b6ec836b721fd079e7295676":[4,0,0,797,2]
 };

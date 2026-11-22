@@ -1,5 +1,7 @@
 var NAVTREEINDEX86 =
 {
+"class_urho3_d_1_1_texture_cube.html#a23f981b0dc344f6aa3a6a5cfc8f02c8d":[4,0,0,265,7],
+"class_urho3_d_1_1_texture_cube.html#a23f981b0dc344f6aa3a6a5cfc8f02c8d":[5,0,2,264,7],
 "class_urho3_d_1_1_texture_cube.html#a2e0810009c8eb10687769fccc8928208":[4,0,0,265,9],
 "class_urho3_d_1_1_texture_cube.html#a2e0810009c8eb10687769fccc8928208":[5,0,2,264,9],
 "class_urho3_d_1_1_texture_cube.html#a3633f6c909624a40539e66752e9b7573":[4,0,0,265,12],
@@ -247,7 +249,5 @@ var NAVTREEINDEX86 =
 "class_urho3_d_1_1_tile_map_object2_d.html#a1a2f6234138cb1befac13239398a3b58":[4,0,0,812,16],
 "class_urho3_d_1_1_tile_map_object2_d.html#a1a2f6234138cb1befac13239398a3b58":[5,0,2,811,16],
 "class_urho3_d_1_1_tile_map_object2_d.html#a23a770306e0da802f525a9ac4c5b3778":[4,0,0,812,20],
-"class_urho3_d_1_1_tile_map_object2_d.html#a23a770306e0da802f525a9ac4c5b3778":[5,0,2,811,20],
-"class_urho3_d_1_1_tile_map_object2_d.html#a328d17d38b2ae587c2b550d1f985246e":[4,0,0,812,7],
-"class_urho3_d_1_1_tile_map_object2_d.html#a328d17d38b2ae587c2b550d1f985246e":[5,0,2,811,7]
+"class_urho3_d_1_1_tile_map_object2_d.html#a23a770306e0da802f525a9ac4c5b3778":[5,0,2,811,20]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX109 =
 {
+"struct_urho3_d_1_1_navigation_path_point.html#a06946288e67c1990193f4637be138d8e":[5,0,2,396,2],
+"struct_urho3_d_1_1_navigation_path_point.html#a3c8d77ac8f9122158bcac0872627ec7e":[4,0,0,397,1],
 "struct_urho3_d_1_1_navigation_path_point.html#a3c8d77ac8f9122158bcac0872627ec7e":[5,0,2,396,1],
 "struct_urho3_d_1_1_navigation_path_point.html#a401162867056b637ab62219d0b8f319d":[4,0,0,397,0],
 "struct_urho3_d_1_1_navigation_path_point.html#a401162867056b637ab62219d0b8f319d":[5,0,2,396,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX109 =
 "struct_urho3_d_1_1_particle_graph_typed_pin.html":[5,0,2,442],
 "struct_urho3_d_1_1_physics_raycast_result.html":[4,0,0,457],
 "struct_urho3_d_1_1_physics_raycast_result.html":[5,0,2,456],
-"struct_urho3_d_1_1_physics_raycast_result.html#a37c126b5444e0e8bc1e063c719ca86b9":[4,0,0,457,4],
-"struct_urho3_d_1_1_physics_raycast_result.html#a37c126b5444e0e8bc1e063c719ca86b9":[5,0,2,456,4],
-"struct_urho3_d_1_1_physics_raycast_result.html#ab0146d82c34a7d55dffbc053b3c2a28b":[4,0,0,457,3]
+"struct_urho3_d_1_1_physics_raycast_result.html#a37c126b5444e0e8bc1e063c719ca86b9":[4,0,0,457,4]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX53 =
 {
+"class_urho3_d_1_1_particle_effect2_d.html#a402ce0d76fc3991cb7d7446ce77969d1":[5,0,2,798,84],
+"class_urho3_d_1_1_particle_effect2_d.html#a4a15f0e94840b852cf843159aa36c6f9":[4,0,0,799,13],
 "class_urho3_d_1_1_particle_effect2_d.html#a4a15f0e94840b852cf843159aa36c6f9":[5,0,2,798,13],
 "class_urho3_d_1_1_particle_effect2_d.html#a4a35893c8806d83f864ae2528bd501ab":[4,0,0,799,80],
 "class_urho3_d_1_1_particle_effect2_d.html#a4a35893c8806d83f864ae2528bd501ab":[5,0,2,798,80],
@@ -247,7 +249,5 @@ var NAVTREEINDEX53 =
 "class_urho3_d_1_1_particle_emitter.html#abf4999f489ff46594718ef2b637deb15":[5,0,2,232,35],
 "class_urho3_d_1_1_particle_emitter.html#ac61e2bdd8719946a586ae73f1082f2f2":[4,0,0,233,21],
 "class_urho3_d_1_1_particle_emitter.html#ac61e2bdd8719946a586ae73f1082f2f2":[5,0,2,232,21],
-"class_urho3_d_1_1_particle_emitter.html#ac6aafcef2f47f3483001ef1818698f9f":[4,0,0,233,12],
-"class_urho3_d_1_1_particle_emitter.html#ac6aafcef2f47f3483001ef1818698f9f":[5,0,2,232,12],
-"class_urho3_d_1_1_particle_emitter.html#ac9641a720fde412731533bcf30347d45":[4,0,0,233,6]
+"class_urho3_d_1_1_particle_emitter.html#ac6aafcef2f47f3483001ef1818698f9f":[4,0,0,233,12]
 };

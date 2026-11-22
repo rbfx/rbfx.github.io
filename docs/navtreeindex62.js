@@ -1,5 +1,7 @@
 var NAVTREEINDEX62 =
 {
+"class_urho3_d_1_1_quaternion.html#a59be2a20efbfd54a6aa5b920ab9aa3f8":[5,0,2,359,29],
+"class_urho3_d_1_1_quaternion.html#a621956593e309a4277917919eee4788e":[4,0,0,360,3],
 "class_urho3_d_1_1_quaternion.html#a621956593e309a4277917919eee4788e":[5,0,2,359,3],
 "class_urho3_d_1_1_quaternion.html#a64939839ee1f237ced919a585c949063":[4,0,0,360,43],
 "class_urho3_d_1_1_quaternion.html#a64939839ee1f237ced919a585c949063":[5,0,2,359,43],
@@ -247,7 +249,5 @@ var NAVTREEINDEX62 =
 "class_urho3_d_1_1_raycast_vehicle.html#a22c0c0d1e11625d7da8c26e0a6c6fc1b":[5,0,2,461,21],
 "class_urho3_d_1_1_raycast_vehicle.html#a2fa84ed88b59ea05511267e89ab8fdb9":[4,0,0,462,40],
 "class_urho3_d_1_1_raycast_vehicle.html#a2fa84ed88b59ea05511267e89ab8fdb9":[5,0,2,461,40],
-"class_urho3_d_1_1_raycast_vehicle.html#a311759e072f5eb4bed939081c433d34f":[4,0,0,462,32],
-"class_urho3_d_1_1_raycast_vehicle.html#a311759e072f5eb4bed939081c433d34f":[5,0,2,461,32],
-"class_urho3_d_1_1_raycast_vehicle.html#a32abf232b06af75374c6ebb594e740de":[4,0,0,462,2]
+"class_urho3_d_1_1_raycast_vehicle.html#a311759e072f5eb4bed939081c433d34f":[4,0,0,462,32]
 };

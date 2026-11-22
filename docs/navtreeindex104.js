@@ -1,5 +1,7 @@
 var NAVTREEINDEX104 =
 {
+"struct_urho3_d_1_1_console_1_1_log_entry.html#a39bd6aaa5d462d53aa2a8030ad8425e7":[5,0,2,730,0,3],
+"struct_urho3_d_1_1_console_1_1_log_entry.html#a67a0c39b65ba6d8be93d3fd0614d0f1c":[4,0,0,731,0,0],
 "struct_urho3_d_1_1_console_1_1_log_entry.html#a67a0c39b65ba6d8be93d3fd0614d0f1c":[5,0,2,730,0,0],
 "struct_urho3_d_1_1_console_1_1_log_entry.html#a8d534c1eb9e12bc4524029ec13910e8c":[4,0,0,731,0,1],
 "struct_urho3_d_1_1_console_1_1_log_entry.html#a8d534c1eb9e12bc4524029ec13910e8c":[5,0,2,730,0,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX104 =
 "struct_urho3_d_1_1_detail_1_1_default_serializer.html":[5,0,2,1,20],
 "struct_urho3_d_1_1_detail_1_1_default_type_caster.html":[5,0,2,1,21],
 "struct_urho3_d_1_1_detail_1_1_enum_string_caster.html":[5,0,2,1,23],
-"struct_urho3_d_1_1_detail_1_1_enum_string_caster_3_01unsigned_01_4.html":[5,0,2,1,24],
-"struct_urho3_d_1_1_detail_1_1_enum_string_safe_caster.html":[5,0,2,1,25],
-"struct_urho3_d_1_1_detail_1_1_enum_string_safe_caster_3_01unsigned_01_4.html":[5,0,2,1,26]
+"struct_urho3_d_1_1_detail_1_1_enum_string_caster_3_01unsigned_01_4.html":[5,0,2,1,24]
 };

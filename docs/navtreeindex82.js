@@ -1,5 +1,7 @@
 var NAVTREEINDEX82 =
 {
+"class_urho3_d_1_1_terrain.html#a3c9d54594a106e0fe2c937660ab207ea":[4,0,0,259,18],
+"class_urho3_d_1_1_terrain.html#a3c9d54594a106e0fe2c937660ab207ea":[5,0,2,258,18],
 "class_urho3_d_1_1_terrain.html#a3d6aa76f9e55988bff2dde95cd9f4bda":[4,0,0,259,43],
 "class_urho3_d_1_1_terrain.html#a3d6aa76f9e55988bff2dde95cd9f4bda":[5,0,2,258,43],
 "class_urho3_d_1_1_terrain.html#a3e1d29b27f0eaf2d3198ec20e8753228":[4,0,0,259,105],
@@ -247,7 +249,5 @@ var NAVTREEINDEX82 =
 "class_urho3_d_1_1_terrain_patch.html#a524018694626623092e477fd675d103f":[4,0,0,260,7],
 "class_urho3_d_1_1_terrain_patch.html#a524018694626623092e477fd675d103f":[5,0,2,259,7],
 "class_urho3_d_1_1_terrain_patch.html#a589e2426367b34b42eddebf89c94af07":[4,0,0,260,36],
-"class_urho3_d_1_1_terrain_patch.html#a589e2426367b34b42eddebf89c94af07":[5,0,2,259,36],
-"class_urho3_d_1_1_terrain_patch.html#a5a68b955b43326786016985ad23000f5":[4,0,0,260,45],
-"class_urho3_d_1_1_terrain_patch.html#a5a68b955b43326786016985ad23000f5":[5,0,2,259,45]
+"class_urho3_d_1_1_terrain_patch.html#a589e2426367b34b42eddebf89c94af07":[5,0,2,259,36]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX61 =
 {
+"class_urho3_d_1_1_pointer_adapter.html#a18ef447850bd6fefae4f18198db8b0c9":[5,0,2,291,9],
+"class_urho3_d_1_1_pointer_adapter.html#a22add951e1f0743fc1784223a76e714c":[4,0,0,292,4],
 "class_urho3_d_1_1_pointer_adapter.html#a22add951e1f0743fc1784223a76e714c":[5,0,2,291,4],
 "class_urho3_d_1_1_pointer_adapter.html#a4aaa5d1df1653f2e3d96b842b327a98d":[4,0,0,292,10],
 "class_urho3_d_1_1_pointer_adapter.html#a4aaa5d1df1653f2e3d96b842b327a98d":[5,0,2,291,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX61 =
 "class_urho3_d_1_1_quaternion.html#a52a4e0715bf223f193b2e949c51e225c":[5,0,2,359,40],
 "class_urho3_d_1_1_quaternion.html#a577841b15533db5ec3ba98fda5692cf6":[4,0,0,360,16],
 "class_urho3_d_1_1_quaternion.html#a577841b15533db5ec3ba98fda5692cf6":[5,0,2,359,16],
-"class_urho3_d_1_1_quaternion.html#a59be2a20efbfd54a6aa5b920ab9aa3f8":[4,0,0,360,29],
-"class_urho3_d_1_1_quaternion.html#a59be2a20efbfd54a6aa5b920ab9aa3f8":[5,0,2,359,29],
-"class_urho3_d_1_1_quaternion.html#a621956593e309a4277917919eee4788e":[4,0,0,360,3]
+"class_urho3_d_1_1_quaternion.html#a59be2a20efbfd54a6aa5b920ab9aa3f8":[4,0,0,360,29]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX106 =
 {
+"struct_urho3_d_1_1_geometry_buffer_preprocess_settings.html#a721f5933e127b46ceef48bf3b8e78966":[5,0,2,179,2],
+"struct_urho3_d_1_1_geometry_buffer_preprocess_settings.html#a9a3e92903047c5b4b3b64f7f3b6a4d74":[4,0,0,180,1],
 "struct_urho3_d_1_1_geometry_buffer_preprocess_settings.html#a9a3e92903047c5b4b3b64f7f3b6a4d74":[5,0,2,179,1],
 "struct_urho3_d_1_1_geometry_buffer_preprocess_settings.html#af77224ba3d50e6b56fa49e1a087c2355":[4,0,0,180,0],
 "struct_urho3_d_1_1_geometry_buffer_preprocess_settings.html#af77224ba3d50e6b56fa49e1a087c2355":[5,0,2,179,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX106 =
 "struct_urho3_d_1_1_joystick_state.html#af86d5ff5f7349c1d130839c846646f7c":[5,0,2,285,0],
 "struct_urho3_d_1_1_key_frame_set.html":[4,0,0,29],
 "struct_urho3_d_1_1_key_frame_set.html":[5,0,2,28],
-"struct_urho3_d_1_1_key_frame_set.html#a1b56afb7bc2f2a679c1c7408cf60296a":[4,0,0,29,7],
-"struct_urho3_d_1_1_key_frame_set.html#a1b56afb7bc2f2a679c1c7408cf60296a":[5,0,2,28,7],
-"struct_urho3_d_1_1_key_frame_set.html#a2b2550f56ab916233ef4f63e7d068165":[4,0,0,29,0]
+"struct_urho3_d_1_1_key_frame_set.html#a1b56afb7bc2f2a679c1c7408cf60296a":[4,0,0,29,7]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX101 =
 {
+"classes.html":[5,1],
+"component-lifecycle.html":[0,0,2,3,0],
 "documentation.html":[0,0],
 "folder-structure.html":[0,0,1],
 "framework-overview.html":[0,0,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX101 =
 "struct_urho3_d_1_1_animation_track.html#a93b02db0bd031bc8ac1c518594bd59d2":[5,0,2,142,7],
 "struct_urho3_d_1_1_animation_track.html#af5613a1767cf5226f7e6469fce11703b":[4,0,0,143,4],
 "struct_urho3_d_1_1_animation_track.html#af5613a1767cf5226f7e6469fce11703b":[5,0,2,142,4],
-"struct_urho3_d_1_1_animation_track.html#aff37bb7241811f95f6051626f0719fe5":[4,0,0,143,5],
-"struct_urho3_d_1_1_animation_track.html#aff37bb7241811f95f6051626f0719fe5":[5,0,2,142,5],
-"struct_urho3_d_1_1_animation_trigger_point.html":[4,0,0,130]
+"struct_urho3_d_1_1_animation_track.html#aff37bb7241811f95f6051626f0719fe5":[4,0,0,143,5]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX105 =
 {
+"struct_urho3_d_1_1_detail_1_1_enum_string_safe_caster.html":[5,0,2,1,25],
+"struct_urho3_d_1_1_detail_1_1_enum_string_safe_caster_3_01unsigned_01_4.html":[5,0,2,1,26],
 "struct_urho3_d_1_1_detail_1_1_keyboard_key_mapping.html":[5,0,2,1,13],
 "struct_urho3_d_1_1_detail_1_1_keyboard_key_mapping.html#a15ae038132a23fe87cbc7df8d8c2849a":[5,0,2,1,13,0],
 "struct_urho3_d_1_1_detail_1_1_keyboard_key_mapping.html#a75c95e8297d9f5d25e5cfbca74eb7a12":[5,0,2,1,13,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX105 =
 "struct_urho3_d_1_1_geometry_batch.html#af3239ddb965e66170dc120326a89881a":[5,0,2,515,1],
 "struct_urho3_d_1_1_geometry_buffer_preprocess_settings.html":[4,0,0,180],
 "struct_urho3_d_1_1_geometry_buffer_preprocess_settings.html":[5,0,2,179],
-"struct_urho3_d_1_1_geometry_buffer_preprocess_settings.html#a721f5933e127b46ceef48bf3b8e78966":[4,0,0,180,2],
-"struct_urho3_d_1_1_geometry_buffer_preprocess_settings.html#a721f5933e127b46ceef48bf3b8e78966":[5,0,2,179,2],
-"struct_urho3_d_1_1_geometry_buffer_preprocess_settings.html#a9a3e92903047c5b4b3b64f7f3b6a4d74":[4,0,0,180,1]
+"struct_urho3_d_1_1_geometry_buffer_preprocess_settings.html#a721f5933e127b46ceef48bf3b8e78966":[4,0,0,180,2]
 };
