@@ -1,5 +1,9 @@
 var NAVTREEINDEX107 =
 {
+"struct_urho3_d_1_1_joystick_state.html#af86d5ff5f7349c1d130839c846646f7c":[5,0,2,285,0],
+"struct_urho3_d_1_1_key_frame_set.html":[4,0,0,29],
+"struct_urho3_d_1_1_key_frame_set.html":[5,0,2,28],
+"struct_urho3_d_1_1_key_frame_set.html#a1b56afb7bc2f2a679c1c7408cf60296a":[4,0,0,29,7],
 "struct_urho3_d_1_1_key_frame_set.html#a1b56afb7bc2f2a679c1c7408cf60296a":[5,0,2,28,7],
 "struct_urho3_d_1_1_key_frame_set.html#a2b2550f56ab916233ef4f63e7d068165":[4,0,0,29,0],
 "struct_urho3_d_1_1_key_frame_set.html#a2b2550f56ab916233ef4f63e7d068165":[5,0,2,28,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX107 =
 "struct_urho3_d_1_1_lightmap_charting_settings.html#aedc63fe84ee3dc5b2dc23767dead5a24":[5,0,2,177,3],
 "struct_urho3_d_1_1_lightmap_charting_settings.html#afc8c3edc70e7c56aea4edfd60f9b8469":[4,0,0,178,1],
 "struct_urho3_d_1_1_lightmap_charting_settings.html#afc8c3edc70e7c56aea4edfd60f9b8469":[5,0,2,177,1],
-"struct_urho3_d_1_1_lightmap_geometry_baking_scene.html":[4,0,0,118],
-"struct_urho3_d_1_1_lightmap_geometry_baking_scene.html":[5,0,2,117],
-"struct_urho3_d_1_1_lightmap_geometry_baking_scene.html#a0a4d473a90ad68c60952b6bf9f490fa1":[4,0,0,118,5],
-"struct_urho3_d_1_1_lightmap_geometry_baking_scene.html#a0a4d473a90ad68c60952b6bf9f490fa1":[5,0,2,117,5],
-"struct_urho3_d_1_1_lightmap_geometry_baking_scene.html#a3ca00dcc8429257f1cdedb0c59ae631f":[4,0,0,118,2]
+"struct_urho3_d_1_1_lightmap_geometry_baking_scene.html":[4,0,0,118]
 };

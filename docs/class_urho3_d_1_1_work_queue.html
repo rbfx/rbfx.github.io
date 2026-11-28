@@ -91,12 +91,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>Initialize</b> (unsig
 <tr class="memitem:a6527da5f670c9548bf8d99dbc4974693" id="r_a6527da5f670c9548bf8d99dbc4974693"><td class="memItemLeft" align="right" valign="top"><a id="a6527da5f670c9548bf8d99dbc4974693" name="a6527da5f670c9548bf8d99dbc4974693"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>Update</b> ()</td></tr>
 <tr class="memdesc:a6527da5f670c9548bf8d99dbc4974693"><td class="mdescLeft">&#160;</td><td class="mdescRight">Do work in main thread. Usually called once per frame. <br /></td></tr>
-<tr class="memitem:a5ede5004cbe5582825a5d1b63f477f34" id="r_a5ede5004cbe5582825a5d1b63f477f34"><td class="memItemLeft" align="right" valign="top"><a id="a5ede5004cbe5582825a5d1b63f477f34" name="a5ede5004cbe5582825a5d1b63f477f34"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>PostTask</b> (TaskFunction &amp;&amp;task, TaskPriority priority=TaskPriority::Medium)</td></tr>
-<tr class="memdesc:a5ede5004cbe5582825a5d1b63f477f34"><td class="mdescLeft">&#160;</td><td class="mdescRight">Post the task for any processing thread. <br /></td></tr>
-<tr class="memitem:a946b8917d2272641ab2fe8f65bcac8a1" id="r_a946b8917d2272641ab2fe8f65bcac8a1"><td class="memItemLeft" align="right" valign="top"><a id="a946b8917d2272641ab2fe8f65bcac8a1" name="a946b8917d2272641ab2fe8f65bcac8a1"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>PostTaskForThread</b> (TaskFunction &amp;&amp;task, TaskPriority priority, unsigned threadIndex)</td></tr>
-<tr class="memdesc:a946b8917d2272641ab2fe8f65bcac8a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Post the task for specified processing thread. <br /></td></tr>
+<tr class="memitem:a14ff4a56d0547e49df1065dc14b541f5" id="r_a14ff4a56d0547e49df1065dc14b541f5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a14ff4a56d0547e49df1065dc14b541f5">PostTask</a> (TaskFunction &amp;&amp;task, TaskPriority priority=TaskPriority::Medium, WorkCompletionToken completionToken=nullptr)</td></tr>
+<tr class="memitem:adbb41ad290de196ec2ad352e558d48ea" id="r_adbb41ad290de196ec2ad352e558d48ea"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adbb41ad290de196ec2ad352e558d48ea">PostTaskForThread</a> (TaskFunction &amp;&amp;task, TaskPriority priority, unsigned threadIndex, WorkCompletionToken completionToken)</td></tr>
 <tr class="memitem:a6c2506d6a35742b37cf23e871fdd5337" id="r_a6c2506d6a35742b37cf23e871fdd5337"><td class="memItemLeft" align="right" valign="top"><a id="a6c2506d6a35742b37cf23e871fdd5337" name="a6c2506d6a35742b37cf23e871fdd5337"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>PostTaskForMainThread</b> (TaskFunction &amp;&amp;task, TaskPriority priority=TaskPriority::Medium)</td></tr>
 <tr class="memdesc:a6c2506d6a35742b37cf23e871fdd5337"><td class="mdescLeft">&#160;</td><td class="mdescRight">Post the task for main thread. <br /></td></tr>
@@ -106,6 +102,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>PostDelayedTaskForMai
 <tr class="memitem:ab8737a5f187cb51af2e4df9819467bdb" id="r_ab8737a5f187cb51af2e4df9819467bdb"><td class="memItemLeft" align="right" valign="top"><a id="ab8737a5f187cb51af2e4df9819467bdb" name="ab8737a5f187cb51af2e4df9819467bdb"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>RunTaskOnMainThread</b> (TaskFunction &amp;&amp;task)</td></tr>
 <tr class="memdesc:ab8737a5f187cb51af2e4df9819467bdb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ensure task is executed on main thread. If called from main thread, task is executed immediately. Otherwise, it runs between frames on main thread. <br /></td></tr>
+<tr class="memitem:abc74912fea6649439e4014c5171cd7ff" id="r_abc74912fea6649439e4014c5171cd7ff"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc74912fea6649439e4014c5171cd7ff">CompleteTask</a> (WorkCompletionToken completionToken, TaskPriority priority=TaskPriority::Low)</td></tr>
 <tr class="memitem:a1bb353d1a85e587ee0cb543176e16103" id="r_a1bb353d1a85e587ee0cb543176e16103"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1bb353d1a85e587ee0cb543176e16103">CompleteImmediateForThisThread</a> ()</td></tr>
 <tr class="memitem:a6c2a0fd2c80cdd461b4ecda2a429c1b0" id="r_a6c2a0fd2c80cdd461b4ecda2a429c1b0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c2a0fd2c80cdd461b4ecda2a429c1b0">CompleteAll</a> ()</td></tr>
 <tr class="memitem:aa7d2d38f458d73ba6e7fca33932c11e5" id="r_aa7d2d38f458d73ba6e7fca33932c11e5"><td class="memItemLeft" align="right" valign="top"><a id="aa7d2d38f458d73ba6e7fca33932c11e5" name="aa7d2d38f458d73ba6e7fca33932c11e5"></a>
@@ -280,6 +277,9 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsScriptStrongRef</b>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a7ac23e2ed44ed821c36e6da40bf16fa6" id="r_a7ac23e2ed44ed821c36e6da40bf16fa6"><td class="memItemLeft" align="right" valign="top"><a id="a7ac23e2ed44ed821c36e6da40bf16fa6" name="a7ac23e2ed44ed821c36e6da40bf16fa6"></a>
+static WorkCompletionToken&#160;</td><td class="memItemRight" valign="bottom"><b>CreateCompletionToken</b> ()</td></tr>
+<tr class="memdesc:a7ac23e2ed44ed821c36e6da40bf16fa6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create new task completion token. It can be reused after it's waited on. <br /></td></tr>
 <tr class="memitem:a6fb742dcc804ded570a70c3aaa4e6f99" id="r_a6fb742dcc804ded570a70c3aaa4e6f99"><td class="memItemLeft" align="right" valign="top"><a id="a6fb742dcc804ded570a70c3aaa4e6f99" name="a6fb742dcc804ded570a70c3aaa4e6f99"></a>
 static unsigned&#160;</td><td class="memItemRight" valign="bottom"><b>GetThreadIndex</b> ()</td></tr>
 <tr class="memdesc:a6fb742dcc804ded570a70c3aaa4e6f99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return current thread index. <br /></td></tr>
@@ -330,12 +330,12 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>maxNonThreadedWorkMs_<
 Friends</h2></td></tr>
 <tr class="memitem:a5cd181bfe09cfad66e8f3d87feef1439" id="r_a5cd181bfe09cfad66e8f3d87feef1439"><td class="memItemLeft" align="right" valign="top"><a id="a5cd181bfe09cfad66e8f3d87feef1439" name="a5cd181bfe09cfad66e8f3d87feef1439"></a>
 class&#160;</td><td class="memItemRight" valign="bottom"><b>WorkerThread</b></td></tr>
-<tr class="memitem:ab71bb3d5e02605af4eeb65a6fda798cb" id="r_ab71bb3d5e02605af4eeb65a6fda798cb"><td class="memTemplParams" colspan="2"><a id="ab71bb3d5e02605af4eeb65a6fda798cb" name="ab71bb3d5e02605af4eeb65a6fda798cb"></a>
+<tr class="memitem:ae2b0f5484667ace86d5542e53749f9b8" id="r_ae2b0f5484667ace86d5542e53749f9b8"><td class="memTemplParams" colspan="2"><a id="ae2b0f5484667ace86d5542e53749f9b8" name="ae2b0f5484667ace86d5542e53749f9b8"></a>
 template&lt;class T&gt; </td></tr>
-<tr class="memitem:ab71bb3d5e02605af4eeb65a6fda798cb template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><b>PostTask</b> (T task, TaskPriority priority=TaskPriority::Medium)</td></tr>
-<tr class="memitem:a5f73a47599cb2ee2fc550bcb05caf79a" id="r_a5f73a47599cb2ee2fc550bcb05caf79a"><td class="memTemplParams" colspan="2"><a id="a5f73a47599cb2ee2fc550bcb05caf79a" name="a5f73a47599cb2ee2fc550bcb05caf79a"></a>
+<tr class="memitem:ae2b0f5484667ace86d5542e53749f9b8 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><b>PostTask</b> (T task, TaskPriority priority=TaskPriority::Medium, WorkCompletionToken completionToken=nullptr)</td></tr>
+<tr class="memitem:a39b101056730599309ec71f6275c1b5a" id="r_a39b101056730599309ec71f6275c1b5a"><td class="memTemplParams" colspan="2"><a id="a39b101056730599309ec71f6275c1b5a" name="a39b101056730599309ec71f6275c1b5a"></a>
 template&lt;class T&gt; </td></tr>
-<tr class="memitem:a5f73a47599cb2ee2fc550bcb05caf79a template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><b>PostTaskForThread</b> (T task, TaskPriority priority, unsigned threadIndex)</td></tr>
+<tr class="memitem:a39b101056730599309ec71f6275c1b5a template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><b>PostTaskForThread</b> (T task, TaskPriority priority, unsigned threadIndex, WorkCompletionToken completionToken)</td></tr>
 <tr class="memitem:aa48f9eb66f06482b0ed2c904121c82b9" id="r_aa48f9eb66f06482b0ed2c904121c82b9"><td class="memTemplParams" colspan="2"><a id="aa48f9eb66f06482b0ed2c904121c82b9" name="aa48f9eb66f06482b0ed2c904121c82b9"></a>
 template&lt;class T&gt; </td></tr>
 <tr class="memitem:aa48f9eb66f06482b0ed2c904121c82b9 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><b>PostTaskForMainThread</b> (T task, TaskPriority priority=TaskPriority::Medium)</td></tr>
@@ -411,6 +411,87 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Complete tasks with Immediate priority, posted from this thread. Can be called only from main thread or from another task. </p>
+
+</div>
+</div>
+<a id="abc74912fea6649439e4014c5171cd7ff" name="abc74912fea6649439e4014c5171cd7ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc74912fea6649439e4014c5171cd7ff">&#9670;&#160;</a></span>CompleteTask()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Urho3D::WorkQueue::CompleteTask </td>
+          <td>(</td>
+          <td class="paramtype">WorkCompletionToken</td>          <td class="paramname"><span class="paramname"><em>completionToken</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TaskPriority</td>          <td class="paramname"><span class="paramname"><em>priority</em></span><span class="paramdefsep"> = </span><span class="paramdefval">TaskPriority::Low</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Complete specific task. Will also run tasks of specified priority or higher. Can be called only from main thread or from another task. </p>
+
+</div>
+</div>
+<a id="a14ff4a56d0547e49df1065dc14b541f5" name="a14ff4a56d0547e49df1065dc14b541f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14ff4a56d0547e49df1065dc14b541f5">&#9670;&#160;</a></span>PostTask()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Urho3D::WorkQueue::PostTask </td>
+          <td>(</td>
+          <td class="paramtype">TaskFunction &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>task</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TaskPriority</td>          <td class="paramname"><span class="paramname"><em>priority</em></span><span class="paramdefsep"> = </span><span class="paramdefval">TaskPriority::Medium</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">WorkCompletionToken</td>          <td class="paramname"><span class="paramname"><em>completionToken</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Post the task for any processing thread. If token is provided when task is posted, this token must be waited on via CompleteTask. </p>
+
+</div>
+</div>
+<a id="adbb41ad290de196ec2ad352e558d48ea" name="adbb41ad290de196ec2ad352e558d48ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adbb41ad290de196ec2ad352e558d48ea">&#9670;&#160;</a></span>PostTaskForThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Urho3D::WorkQueue::PostTaskForThread </td>
+          <td>(</td>
+          <td class="paramtype">TaskFunction &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>task</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TaskPriority</td>          <td class="paramname"><span class="paramname"><em>priority</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned</td>          <td class="paramname"><span class="paramname"><em>threadIndex</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">WorkCompletionToken</td>          <td class="paramname"><span class="paramname"><em>completionToken</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Post the task for specified processing thread. If token is provided when task is posted, this token must be waited on via CompleteTask. </p>
 
 </div>
 </div>

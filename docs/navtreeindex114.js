@@ -1,5 +1,9 @@
 var NAVTREEINDEX114 =
 {
+"struct_urho3_d_1_1_vertex_buffer_desc.html#ad49acac38c26100f2af4f1494c73ae29":[5,0,2,199,1],
+"struct_urho3_d_1_1_vertex_buffer_desc.html#ae2d53f0455e48ea95f41c7e67c86d927":[4,0,0,200,3],
+"struct_urho3_d_1_1_vertex_buffer_desc.html#ae2d53f0455e48ea95f41c7e67c86d927":[5,0,2,199,3],
+"struct_urho3_d_1_1_vertex_buffer_morph.html":[4,0,0,198],
 "struct_urho3_d_1_1_vertex_buffer_morph.html":[5,0,2,197],
 "struct_urho3_d_1_1_vertex_buffer_morph.html#a2abfcea565f9e414c559825580b52751":[4,0,0,198,0],
 "struct_urho3_d_1_1_vertex_buffer_morph.html#a2abfcea565f9e414c559825580b52751":[5,0,2,197,0],
