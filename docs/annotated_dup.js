@@ -1115,6 +1115,5 @@ var annotated_dup =
     [ "_IMAGE_ROM_HEADERS", "struct___i_m_a_g_e___r_o_m___h_e_a_d_e_r_s.html", null ],
     [ "_IMAGE_ROM_OPTIONAL_HEADER", "struct___i_m_a_g_e___r_o_m___o_p_t_i_o_n_a_l___h_e_a_d_e_r.html", null ],
     [ "_IMAGE_SECTION_HEADER", "struct___i_m_a_g_e___s_e_c_t_i_o_n___h_e_a_d_e_r.html", null ],
-    [ "_IMAGE_THUNK_DATA", "struct___i_m_a_g_e___t_h_u_n_k___d_a_t_a.html", null ],
-    [ "PtrPair", "struct_ptr_pair.html", "struct_ptr_pair" ]
+    [ "_IMAGE_THUNK_DATA", "struct___i_m_a_g_e___t_h_u_n_k___d_a_t_a.html", null ]
 ];

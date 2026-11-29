@@ -1,8 +1,5 @@
 var NAVTREEINDEX113 =
 {
-"struct_urho3_d_1_1_tetrahedron.html#ae8dd0f76f08c378ddba10dd0220bb6fd":[5,0,2,376,5],
-"struct_urho3_d_1_1_text_params3_d.html":[4,0,0,784],
-"struct_urho3_d_1_1_text_params3_d.html":[5,0,2,783],
 "struct_urho3_d_1_1_text_params3_d.html#a07d1f61d68601b09bc7d2a170268fab4":[4,0,0,784,14],
 "struct_urho3_d_1_1_text_params3_d.html#a07d1f61d68601b09bc7d2a170268fab4":[5,0,2,783,14],
 "struct_urho3_d_1_1_text_params3_d.html#a1eb803e9f0798f2c9b84b92416228f5d":[4,0,0,784,9],
@@ -249,5 +246,8 @@ var NAVTREEINDEX113 =
 "struct_urho3_d_1_1_vertex_buffer_desc.html#a7f983f6ed0755358f9eb1cb1782143ef":[5,0,2,199,0],
 "struct_urho3_d_1_1_vertex_buffer_desc.html#a802087ef0821500e028b0087ae4b3c9d":[4,0,0,200,2],
 "struct_urho3_d_1_1_vertex_buffer_desc.html#a802087ef0821500e028b0087ae4b3c9d":[5,0,2,199,2],
-"struct_urho3_d_1_1_vertex_buffer_desc.html#ad49acac38c26100f2af4f1494c73ae29":[4,0,0,200,1]
+"struct_urho3_d_1_1_vertex_buffer_desc.html#ad49acac38c26100f2af4f1494c73ae29":[4,0,0,200,1],
+"struct_urho3_d_1_1_vertex_buffer_desc.html#ad49acac38c26100f2af4f1494c73ae29":[5,0,2,199,1],
+"struct_urho3_d_1_1_vertex_buffer_desc.html#ae2d53f0455e48ea95f41c7e67c86d927":[4,0,0,200,3],
+"struct_urho3_d_1_1_vertex_buffer_desc.html#ae2d53f0455e48ea95f41c7e67c86d927":[5,0,2,199,3]
 };

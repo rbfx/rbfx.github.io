@@ -156,19 +156,19 @@ var NAVTREEINDEX =
 "class_urho3_d_1_1_x_m_l_element.html#a9d706ae39db36594ee3f29e66568672c",
 "class_urho3_d_1_1_x_path_result_set.html#a25affd826726d1d2d436df876989ea2f",
 "class_urho3_d_1_1_zone_lookup_index.html#adccb07fdb870e3ee768c338d0dc7d264",
-"struct_urho3_d_1_1_animation_track.html#a93b02db0bd031bc8ac1c518594bd59d2",
-"struct_urho3_d_1_1_bias_parameters.html#af20c7211a2598a75aa9cf2ebcdf58897",
-"struct_urho3_d_1_1_console_1_1_log_entry.html",
-"struct_urho3_d_1_1_detail_1_1_default_serializer.html",
-"struct_urho3_d_1_1_geometry_batch.html#af3239ddb965e66170dc120326a89881a",
-"struct_urho3_d_1_1_joystick_state.html#af86d5ff5f7349c1d130839c846646f7c",
-"struct_urho3_d_1_1_lightmap_geometry_baking_scene.html",
-"struct_urho3_d_1_1_navigation_geometry_info.html#ae268c39f11a4082c07787f7cd6f83e2e",
-"struct_urho3_d_1_1_particle_graph_typed_pin.html",
-"struct_urho3_d_1_1_render_pass_1_1_attributes.html",
-"struct_urho3_d_1_1_source_batch2_d.html#a7e62fd89cf3d21764c920864dd15d604",
-"struct_urho3_d_1_1_tetrahedron.html#ae8dd0f76f08c378ddba10dd0220bb6fd",
-"struct_urho3_d_1_1_vertex_buffer_desc.html#ad49acac38c26100f2af4f1494c73ae29"
+"struct_urho3_d_1_1_animation_track.html#aff37bb7241811f95f6051626f0719fe5",
+"struct_urho3_d_1_1_billboard.html",
+"struct_urho3_d_1_1_console_1_1_log_entry.html#a39bd6aaa5d462d53aa2a8030ad8425e7",
+"struct_urho3_d_1_1_detail_1_1_enum_string_caster_3_01unsigned_01_4.html",
+"struct_urho3_d_1_1_geometry_buffer_preprocess_settings.html#a721f5933e127b46ceef48bf3b8e78966",
+"struct_urho3_d_1_1_key_frame_set.html#a1b56afb7bc2f2a679c1c7408cf60296a",
+"struct_urho3_d_1_1_lightmap_geometry_baking_scene.html#a3ca00dcc8429257f1cdedb0c59ae631f",
+"struct_urho3_d_1_1_navigation_path_point.html#a06946288e67c1990193f4637be138d8e",
+"struct_urho3_d_1_1_physics_raycast_result.html#a37c126b5444e0e8bc1e063c719ca86b9",
+"struct_urho3_d_1_1_render_pass_traits.html#a0436d54bd85016064fc084efb7257021",
+"struct_urho3_d_1_1_source_batch2_d.html#a974baf67b6ec836b721fd079e7295676",
+"struct_urho3_d_1_1_text_params3_d.html#a07d1f61d68601b09bc7d2a170268fab4",
+"struct_urho3_d_1_1_vertex_buffer_morph.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

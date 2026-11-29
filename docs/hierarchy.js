@@ -827,7 +827,6 @@ var hierarchy =
     [ "Urho3D::PrioritySignal&lt; Signature, Priority, Sender &gt;", "class_urho3_d_1_1_priority_signal.html", null ],
     [ "Urho3D::MaterialInspectorWidget::PropertyDesc", "struct_urho3_d_1_1_material_inspector_widget_1_1_property_desc.html", null ],
     [ "Urho3D::ResourceInspectorWidget::PropertyDesc", "struct_urho3_d_1_1_resource_inspector_widget_1_1_property_desc.html", null ],
-    [ "PtrPair", "struct_ptr_pair.html", null ],
     [ "Urho3D::Quaternion", "class_urho3_d_1_1_quaternion.html", null ],
     [ "Urho3D::ReflectionProbeManager::QueuedReflectionProbe", "struct_urho3_d_1_1_reflection_probe_manager_1_1_queued_reflection_probe.html", null ],
     [ "Urho3D::TextRenderer3D::QueuedTextElement", "struct_urho3_d_1_1_text_renderer3_d_1_1_queued_text_element.html", null ],
