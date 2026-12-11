@@ -17,7 +17,7 @@
 var Module = typeof Module !== "undefined" ? Module : {};
 
 // Determine the runtime environment we are in. You can customize this by
-// setting the ENVIRONMENT setting at compile time (see settings.js).
+// setting the ENVIRONMENT setting at compile time.
 // Attempt to auto-detect the environment
 var ENVIRONMENT_IS_WEB = !!globalThis.window;
 
@@ -206,11 +206,10 @@ var err = defaultPrintErr;
 //    site/build/text/docs/api_reference/preamble.js.txt
 // You can also build docs locally as HTML or other formats in site/
 // An online HTML version (which may be of a different version of Emscripten)
-//    is up at http://kripken.github.io/emscripten-site/docs/api_reference/preamble.js.html
+//    is up at https://emscripten.org/docs/api_reference/preamble.js.html
 var wasmBinary;
 
 // Wasm globals
-// For sending to workers.
 var wasmModule;
 
 //========================================
@@ -459,19 +458,11 @@ async function createWasm() {
   // Load the wasm module and create an instance of using native support in the JS engine.
   // handle a generated wasm instance, receiving its exports and
   // performing other necessary setup
-  function receiveInstance(instance, module) {
+  function receiveInstance(instance) {
     wasmExports = instance.exports;
     registerTLSInit(wasmExports["_emscripten_tls_init"]);
     assignWasmExports(wasmExports);
-    // We now have the Wasm module loaded up, keep a reference to the compiled module so we can post it to the workers.
-    wasmModule = module;
     return wasmExports;
-  }
-  // Prefer streaming instantiation if available.
-  function receiveInstantiationResult(result) {
-    // 'result' is a ResultObject object which has both the module and instance.
-    // receiveInstance() will swap in the exports (to Module.asm) so they can be called
-    return receiveInstance(result["instance"], result["module"]);
   }
   var info = getWasmImports();
   // User shell pages can write their own Module.instantiateWasm = function(imports, successCallback) callback
@@ -483,19 +474,22 @@ async function createWasm() {
   var instantiateWasm = Module["instantiateWasm"];
   if (instantiateWasm) {
     return new Promise(resolve => {
-      instantiateWasm(info, (inst, mod) => resolve(receiveInstance(inst, mod)));
+      instantiateWasm(info, (inst, mod) => {
+        wasmModule = mod;
+        resolve(receiveInstance(inst));
+      });
     });
   }
   if ((ENVIRONMENT_IS_PTHREAD)) {
     // Instantiate from the module that was received via postMessage from
     // the main thread. We can just use sync instantiation in the worker.
     var instance = new WebAssembly.Instance(wasmModule, getWasmImports());
-    return receiveInstance(instance, wasmModule);
+    return receiveInstance(instance);
   }
   wasmBinaryFile ??= findWasmBinary();
   var result = await instantiateAsync(wasmBinary, wasmBinaryFile, info);
-  var exports = receiveInstantiationResult(result);
-  return exports;
+  wasmModule = result.module;
+  return receiveInstance(result.instance);
 }
 
 // end include: preamble.js
@@ -656,7 +650,7 @@ var __emscripten_thread_mailbox_await = pthread_ptr => {
     // here as long as they match.
     var wait = Atomics.waitAsync((growMemViews(), HEAP32), ((pthread_ptr) >> 2), pthread_ptr);
     wait.value.then(checkMailbox);
-    var waitingAsync = pthread_ptr + 112;
+    var waitingAsync = pthread_ptr + 144;
     Atomics.store((growMemViews(), HEAP32), ((waitingAsync) >> 2), 1);
   }
 };
@@ -785,8 +779,7 @@ var PThread = {
     PThread.tlsInitFunctions.forEach(f => f());
   },
   loadWasmModuleToWorker: worker => new Promise(onFinishedLoading => {
-    worker.onmessage = e => {
-      var d = e.data;
+    worker.onmessage = ({data: d}) => {
       var cmd = d.cmd;
       // If this message is intended to a recipient that is not the main
       // thread, forward it to the target thread. This is currently only
@@ -1056,7 +1049,7 @@ var UTF8ToString_cache = {};
    */ var UTF8ToString = (ptr, maxBytesToRead, ignoreNul) => {
   // Only cache full string reads (when maxBytesToRead is omitted).
   // We use `== null` here since its shorter than `=== undefined`
-  var useCache = maxBytesToRead == null && ptr >= 1024 && ptr < 1503753;
+  var useCache = maxBytesToRead == null && ptr >= 1024 && ptr < 1504777;
   if (useCache) {
     var rtn = UTF8ToString_cache[ptr];
     if (rtn != null) {
@@ -2547,7 +2540,7 @@ var initRandomFill = () => {
     var nodeCrypto = require("node:crypto");
     return view => (nodeCrypto.randomFillSync(view), 0);
   }
-  // like with most Web APIs, we can't use Web Crypto API directly on shared memory,
+  // like with most Web APIs, we can't use Web Crypto API directly on shared or resizable memory,
   // so we need to create an intermediate buffer and copy it to the destination
   return view => (view.set(crypto.getRandomValues(new Uint8Array(view.byteLength))), 
   0);
@@ -3547,12 +3540,10 @@ var FS = {
       // noent_okay makes it so that if the final component of the path
       // doesn't exist, lookupPath returns `node: undefined`. `path` will be
       // updated to point to the target of all symlinks.
-      var lookup = FS.lookupPath(path, {
+      ({node, path} = FS.lookupPath(path, {
         follow: !(flags & O_NOFOLLOW),
         noent_okay: true
-      });
-      node = lookup.node;
-      path = lookup.path;
+      }));
     }
     // perhaps we need to create the node
     var created = false;
@@ -4710,9 +4701,7 @@ var SOCKFS = {
       } else {
         // create the actual websocket object and connect
         try {
-          // The default value is 'ws://' the replace is needed because the compiler replaces '//' comments with '#'
-          // comments without checking context, so we'd end up with ws:#, the replace swaps the '#' for '//' again.
-          var url = "ws://".replace("#", "//");
+          var url = "ws://";
           // Make the WebSocket subprotocol (Sec-WebSocket-Protocol) default to binary if no configuration is set.
           var subProtocols = "binary";
           // The default value is 'binary'
@@ -5839,7 +5828,7 @@ var AsciiToString_cache = {};
 
 var AsciiToString = ptr => {
   var origPtr = ptr;
-  var useCache = ptr >= 1024 && ptr < 1503753;
+  var useCache = ptr >= 1024 && ptr < 1504777;
   if (useCache) {
     var rtn = AsciiToString_cache[origPtr];
     if (rtn != null) {
@@ -6426,7 +6415,7 @@ var UTF16Decoder = globalThis.TextDecoder ? new TextDecoder("utf-16le") : undefi
 
 var UTF16ToString = (ptr, maxBytesToRead, ignoreNul) => {
   var idx = ((ptr) >> 1);
-  var endIdx = findStringEnd((growMemViews(), HEAPU16), idx, maxBytesToRead / 2, ignoreNul);
+  var endIdx = findStringEnd((growMemViews(), HEAPU16), idx, Math.floor(maxBytesToRead / 2), ignoreNul);
   // When using conditional TextDecoder, skip it for short strings as the overhead of the native call is not worth it.
   if (endIdx - idx > 16 && UTF16Decoder) return UTF16Decoder.decode((growMemViews(), 
   HEAPU16).slice(idx, endIdx));
@@ -6449,7 +6438,7 @@ var UTF32ToString = (ptr, maxBytesToRead, ignoreNul) => {
   var startIdx = ((ptr) >> 2);
   // If maxBytesToRead is not passed explicitly, it will be undefined, and this
   // will always evaluate to true. This saves on code size.
-  for (var i = 0; !(i >= maxBytesToRead / 4); i++) {
+  for (var i = 0; !(i * 4 + 4 > maxBytesToRead); i++) {
     var utf32 = (growMemViews(), HEAPU32)[startIdx + i];
     if (!utf32 && !ignoreNul) break;
     str += String.fromCodePoint(utf32);
@@ -6478,7 +6467,7 @@ var stringToUTF16 = (str, outPtr, maxBytesToWrite = 2147483647) => {
   maxBytesToWrite -= 2;
   // Null terminator.
   var startPtr = outPtr;
-  var numCharsToWrite = (maxBytesToWrite < str.length * 2) ? (maxBytesToWrite / 2) : str.length;
+  var numCharsToWrite = (maxBytesToWrite < str.length * 2) ? Math.floor(maxBytesToWrite / 2) : str.length;
   for (var i = 0; i < numCharsToWrite; ++i) {
     // charCodeAt returns a UTF-16 encoded code unit, so it can be directly written to the HEAP.
     var codeUnit = str.charCodeAt(i);
@@ -6747,7 +6736,10 @@ var emval_returnValue = (toReturnWire, destructorsRef, handle) => {
 };
 
 var emval_invokerFunctions = {
-  "3t1": (toReturnWire, argFromPtr0) => (handle, methodName, destructorsRef, args) => emval_returnValue(toReturnWire, destructorsRef, argFromPtr0(args))
+  "3t1": (toReturnWire, argFromPtr0) => (handle, methodName, destructorsRef, args) => {
+    var a0 = argFromPtr0(args);
+    return emval_returnValue(toReturnWire, destructorsRef, a0);
+  }
 };
 
 var requireRegisteredType = (typeID, humanName) => {
@@ -6766,9 +6758,14 @@ var emval_lookupTypes = (argCount, argTypes) => {
   return a;
 };
 
+var readEmValFromPointer = pointer => Emval.toValue((growMemViews(), HEAPU32)[((pointer) >> 2)]);
+
 var __emval_create_invoker = (argCount, argTypesPtr, kind) => {
   var [retType, ...argTypes] = emval_lookupTypes(argCount, argTypesPtr);
-  var argFromPtr = argTypes.map(type => type.readValueFromPointer.bind(type));
+  // WireTypePack borrows `val` handles without incref, so read EmValType
+  // without decref. std::optional uses EmValOptionalType (a distinct object)
+  // and still decrefs via readPointer.
+  var argFromPtr = argTypes.map(type => type == EmValType ? readEmValFromPointer : type.readValueFromPointer.bind(type));
   argCount--;
   // remove the extracted return type
   var signature = `${kind}${retType.isVoid ? "f" : "t"}${argCount}`;
@@ -6801,12 +6798,6 @@ var __emval_get_property = (handle, key) => {
   handle = Emval.toValue(handle);
   key = Emval.toValue(key);
   return Emval.toHandle(handle[key]);
-};
-
-var __emval_incref = handle => {
-  if (handle > EMVAL_LAST_RESERVED_HANDLE) {
-    emval_handles[handle + 1] += 1;
-  }
 };
 
 var __emval_invoke = (caller, handle, methodName, destructorsRef, args) => emval_methodCallers[caller](handle, methodName, destructorsRef, args);
@@ -7542,8 +7533,8 @@ var getEmscriptenSupportedExtensions = ctx => {
   // Restrict the list of advertised extensions to those that we actually
   // support.
   var supportedExtensions = [ // WebGL 2 extensions
-  "EXT_color_buffer_float", "EXT_conservative_depth", "EXT_disjoint_timer_query_webgl2", "EXT_texture_norm16", "NV_shader_noperspective_interpolation", "WEBGL_clip_cull_distance", // WebGL 1 and WebGL 2 extensions
-  "EXT_clip_control", "EXT_color_buffer_half_float", "EXT_depth_clamp", "EXT_float_blend", "EXT_polygon_offset_clamp", "EXT_texture_compression_bptc", "EXT_texture_compression_rgtc", "EXT_texture_filter_anisotropic", "KHR_parallel_shader_compile", "OES_texture_float_linear", "WEBGL_blend_func_extended", "WEBGL_compressed_texture_astc", "WEBGL_compressed_texture_etc", "WEBGL_compressed_texture_etc1", "WEBGL_compressed_texture_s3tc", "WEBGL_compressed_texture_s3tc_srgb", "WEBGL_debug_renderer_info", "WEBGL_debug_shaders", "WEBGL_lose_context", "WEBGL_multi_draw", "WEBGL_polygon_mode" ];
+  "EXT_color_buffer_float", "EXT_conservative_depth", "EXT_disjoint_timer_query_webgl2", "EXT_render_snorm", "EXT_texture_norm16", "NV_shader_noperspective_interpolation", "OES_sample_variables", "OES_shader_multisample_interpolation", "WEBGL_clip_cull_distance", "WEBGL_draw_instanced_base_vertex_base_instance", "WEBGL_multi_draw_instanced_base_vertex_base_instance", "WEBGL_render_shared_exponent", "WEBGL_stencil_texturing", // WebGL 1 and WebGL 2 extensions
+  "EXT_clip_control", "EXT_color_buffer_half_float", "EXT_depth_clamp", "EXT_float_blend", "EXT_polygon_offset_clamp", "EXT_texture_compression_bptc", "EXT_texture_compression_rgtc", "EXT_texture_filter_anisotropic", "EXT_texture_mirror_clamp_to_edge", "KHR_parallel_shader_compile", "OES_texture_float_linear", "WEBGL_blend_func_extended", "WEBGL_compressed_texture_astc", "WEBGL_compressed_texture_etc", "WEBGL_compressed_texture_etc1", "WEBGL_compressed_texture_pvrtc", "WEBGL_compressed_texture_s3tc", "WEBGL_compressed_texture_s3tc_srgb", "WEBGL_debug_renderer_info", "WEBGL_debug_shaders", "WEBGL_lose_context", "WEBGL_multi_draw", "WEBGL_polygon_mode" ];
   // .getSupportedExtensions() can return null if context is lost, so coerce to empty array.
   return ctx.getSupportedExtensions()?.filter(ext => supportedExtensions.includes(ext)) ?? [];
 };
@@ -8340,55 +8331,11 @@ const EM_TIMING_SETTIMEOUT = 0;
   MainLoop.func = iterFunc;
   MainLoop.arg = arg;
   var thisMainLoopId = MainLoop.currentlyRunningMainloop;
-  function checkIsRunning() {
-    if (thisMainLoopId < MainLoop.currentlyRunningMainloop) {
-      maybeExit();
-      return false;
-    }
-    return true;
-  }
   // We create the loop runner here but it is not actually running until
   // _emscripten_set_main_loop_timing is called (which might happen at a
   // later time).
-  MainLoop.runner = function MainLoop_runner() {
-    if (ABORT) return;
-    if (MainLoop.queue.length > 0) {
-      var start = Date.now();
-      var blocker = MainLoop.queue.shift();
-      blocker.func(blocker.arg);
-      if (MainLoop.remainingBlockers) {
-        var remaining = MainLoop.remainingBlockers;
-        var next = remaining % 1 == 0 ? remaining - 1 : Math.floor(remaining);
-        if (blocker.counted) {
-          MainLoop.remainingBlockers = next;
-        } else {
-          // not counted, but move the progress along a tiny bit
-          next = next + .5;
-          // do not steal all the next one's progress
-          MainLoop.remainingBlockers = (8 * remaining + next) / 9;
-        }
-      }
-      MainLoop.updateStatus();
-      // catches pause/resume main loop from blocker execution
-      if (!checkIsRunning()) return;
-      setTimeout(MainLoop.runner, 0);
-      return;
-    }
-    // catch pauses from non-main loop sources
-    if (!checkIsRunning()) return;
-    // Implement very basic swap interval control
-    MainLoop.currentFrameNumber = MainLoop.currentFrameNumber + 1 | 0;
-    if (MainLoop.timingMode == EM_TIMING_RAF && MainLoop.timingValue > 1 && MainLoop.currentFrameNumber % MainLoop.timingValue != 0) {
-      // Not the scheduled time to render this frame - skip.
-      MainLoop.scheduler();
-      return;
-    } else if (MainLoop.timingMode == EM_TIMING_SETTIMEOUT) {
-      MainLoop.tickStartTime = _emscripten_get_now();
-    }
-    MainLoop.runIter(iterFunc);
-    // catch pauses from the main loop itself
-    if (!checkIsRunning()) return;
-    MainLoop.scheduler();
+  MainLoop.runner = () => {
+    MainLoop.tick(thisMainLoopId);
   };
   if (!noSetTiming) {
     if (fps > 0) {
@@ -8425,12 +8372,10 @@ var MainLoop = {
   },
   resume() {
     MainLoop.currentlyRunningMainloop++;
-    var timingMode = MainLoop.timingMode;
-    var timingValue = MainLoop.timingValue;
-    var func = MainLoop.func;
+    const {timingMode, timingValue, func, arg} = MainLoop;
     MainLoop.func = null;
     // do not set timing and call scheduler, we will do it on the next lines
-    setMainLoop(func, 0, false, MainLoop.arg, true);
+    setMainLoop(func, 0, false, arg, true);
     _emscripten_set_main_loop_timing(timingMode, timingValue);
     MainLoop.scheduler();
   },
@@ -8484,6 +8429,53 @@ var MainLoop = {
     } else {
       MainLoop.fakeRequestAnimationFrame(func);
     }
+  },
+  checkIsRunning(mainLoopId) {
+    if (mainLoopId < MainLoop.currentlyRunningMainloop) {
+      maybeExit();
+      return false;
+    }
+    return true;
+  },
+  tick(mainLoopId) {
+    if (ABORT) return;
+    if (MainLoop.queue.length > 0) {
+      var start = Date.now();
+      var blocker = MainLoop.queue.shift();
+      blocker.func(blocker.arg);
+      if (MainLoop.remainingBlockers) {
+        var remaining = MainLoop.remainingBlockers;
+        var next = remaining % 1 == 0 ? remaining - 1 : Math.floor(remaining);
+        if (blocker.counted) {
+          MainLoop.remainingBlockers = next;
+        } else {
+          // not counted, but move the progress along a tiny bit
+          next = next + .5;
+          // do not steal all the next one's progress
+          MainLoop.remainingBlockers = (8 * remaining + next) / 9;
+        }
+      }
+      MainLoop.updateStatus();
+      // catches pause/resume main loop from blocker execution
+      if (!MainLoop.checkIsRunning(mainLoopId)) return;
+      setTimeout(MainLoop.runner, 0);
+      return;
+    }
+    // catch pauses from non-main loop sources
+    if (!MainLoop.checkIsRunning(mainLoopId)) return;
+    // Implement very basic swap interval control
+    MainLoop.currentFrameNumber = MainLoop.currentFrameNumber + 1 | 0;
+    if (MainLoop.timingMode == EM_TIMING_RAF && MainLoop.timingValue > 1 && MainLoop.currentFrameNumber % MainLoop.timingValue != 0) {
+      // Not the scheduled time to render this frame - skip.
+      MainLoop.scheduler();
+      return;
+    } else if (MainLoop.timingMode == EM_TIMING_SETTIMEOUT) {
+      MainLoop.tickStartTime = _emscripten_get_now();
+    }
+    MainLoop.runIter(MainLoop.func);
+    // catch pauses from the main loop itself
+    if (!MainLoop.checkIsRunning(mainLoopId)) return;
+    MainLoop.scheduler();
   }
 };
 
@@ -8499,7 +8491,11 @@ var _emscripten_set_main_loop_timing = (mode, value) => {
     runtimeKeepalivePush();
   }
   if (mode == EM_TIMING_SETTIMEOUT) {
+    if (!MainLoop.scheduler) {
+      MainLoop.tickStartTime = _emscripten_get_now();
+    }
     MainLoop.scheduler = function MainLoop_scheduler_setTimeout() {
+      // Node.js warns if a negative timeout would be passed.
       var timeUntilNextTick = Math.max(0, MainLoop.tickStartTime + value - _emscripten_get_now()) | 0;
       setTimeout(MainLoop.runner, timeUntilNextTick);
     };
@@ -9412,7 +9408,7 @@ var _emscripten_glClientWaitSync = (sync, flags, timeout) => {
   // WebGL2 vs GLES3 differences: in GLES3, the timeout parameter is a uint64, where 0xFFFFFFFFFFFFFFFFULL means GL_TIMEOUT_IGNORED.
   // In JS, there's no 64-bit value types, so instead timeout is taken to be signed, and GL_TIMEOUT_IGNORED is given value -1.
   // Inherently the value accepted in the timeout is lossy, and can't take in arbitrary u64 bit pattern (but most likely doesn't matter)
-  // See https://www.khronos.org/registry/webgl/specs/latest/2.0/#5.15
+  // See https://registry.khronos.org/webgl/specs/latest/2.0/#5.15
   timeout = Number(timeout);
   return GLctx.clientWaitSync(GL.syncs[sync], flags, timeout);
 };
@@ -9670,6 +9666,10 @@ var _emscripten_glDisable = x0 => GLctx.disable(x0);
 
 var _emscripten_glDisableVertexAttribArray = index => {
   var cb = GL.currentContext.clientBuffers[index];
+  if (!cb) {
+    GL.recordError(GL_INVALID_VALUE);
+    return;
+  }
   cb.enabled = false;
   GLctx.disableVertexAttribArray(index);
 };
@@ -9765,6 +9765,10 @@ var _emscripten_glEnable = x0 => GLctx.enable(x0);
 
 var _emscripten_glEnableVertexAttribArray = index => {
   var cb = GL.currentContext.clientBuffers[index];
+  if (!cb) {
+    GL.recordError(GL_INVALID_VALUE);
+    return;
+  }
   cb.enabled = true;
   GLctx.enableVertexAttribArray(index);
 };
@@ -10943,6 +10947,16 @@ var webglGetProgramUniformLocation = (program, location) => {
       program.uniformLocsById[location] = webglLoc = GLctx.getUniformLocation(program, program.uniformArrayNamesById[location] + (webglLoc > 0 ? `[${webglLoc}]` : ""));
     }
     // Else an already cached WebGLUniformLocation, return it.
+    // In GLES, calling glUniform*() with a location that is neither -1 nor a
+    // valid uniform location of the program generates GL_INVALID_OPERATION.
+    // WebGL API would silently ignore null/undefined locations (those would
+    // be the same scenario as -1 in native GLES), so we must manually raise
+    // the error here. 
+    // However, we cannot enable this when -sGL_EXPLICIT_UNIFORM_LOCATION is used,
+    // since explicit locations of a uniform that the linker deemed inactive must
+    // be silently ignored, and the locations taken up by inactive uniforms are
+    // currently not being tracked.
+    if (!webglLoc && location != -1) GL.recordError(GL_INVALID_OPERATION);
     return webglLoc;
   } else {
     GL.recordError(GL_INVALID_OPERATION);
@@ -11702,6 +11716,10 @@ var _emscripten_glVertexAttribI4uiv = (index, v) => {
 
 var _emscripten_glVertexAttribIPointer = (index, size, type, stride, ptr) => {
   var cb = GL.currentContext.clientBuffers[index];
+  if (!cb) {
+    GL.recordError(GL_INVALID_VALUE);
+    return;
+  }
   if (!GLctx.currentArrayBufferBinding) {
     cb.size = size;
     cb.type = type;
@@ -11720,6 +11738,10 @@ var _emscripten_glVertexAttribIPointer = (index, size, type, stride, ptr) => {
 
 var _emscripten_glVertexAttribPointer = (index, size, type, normalized, stride, ptr) => {
   var cb = GL.currentContext.clientBuffers[index];
+  if (!cb) {
+    GL.recordError(GL_INVALID_VALUE);
+    return;
+  }
   if (!GLctx.currentArrayBufferBinding) {
     cb.size = size;
     cb.type = type;
@@ -11739,7 +11761,7 @@ var _emscripten_glVertexAttribPointer = (index, size, type, normalized, stride, 
 var _emscripten_glViewport = (x0, x1, x2, x3) => GLctx.viewport(x0, x1, x2, x3);
 
 var _emscripten_glWaitSync = (sync, flags, timeout) => {
-  // See WebGL2 vs GLES3 difference on GL_TIMEOUT_IGNORED above (https://www.khronos.org/registry/webgl/specs/latest/2.0/#5.15)
+  // See WebGL2 vs GLES3 difference on GL_TIMEOUT_IGNORED above (https://registry.khronos.org/webgl/specs/latest/2.0/#5.15)
   timeout = Number(timeout);
   GLctx.waitSync(GL.syncs[sync], flags, timeout);
 };
@@ -14066,7 +14088,7 @@ Module["FS_createLazyFile"] = FS_createLazyFile;
 var proxiedFunctionTable = [ exitOnMainThread, _proc_exit, pthreadCreateProxied, ___syscall_bind, ___syscall_fcntl64, ___syscall_fstat64, ___syscall_getcwd, ___syscall_getdents64, ___syscall_ioctl, ___syscall_lstat64, ___syscall_mkdirat, ___syscall_newfstatat, ___syscall_openat, ___syscall_recvfrom, ___syscall_rmdir, ___syscall_sendto, ___syscall_setsockopt, ___syscall_socket, ___syscall_stat64, ___syscall_unlinkat, _eglBindAPI, _eglChooseConfig, _eglCreateContext, _eglCreateWindowSurface, _eglDestroyContext, _eglDestroySurface, _eglGetConfigAttrib, _eglGetDisplay, _eglGetError, _eglInitialize, _eglMakeCurrent, _eglQueryString, _eglSwapBuffers, _eglSwapInterval, _eglTerminate, _eglWaitClient, _eglWaitNative, _emscripten_exit_fullscreen, getCanvasSizeMainThread, setCanvasElementSizeMainThread, _emscripten_exit_pointerlock, _emscripten_get_device_pixel_ratio, _emscripten_get_element_css_size, _emscripten_get_gamepad_status, _emscripten_get_num_gamepads, _emscripten_get_screen_size, _emscripten_request_fullscreen_strategy, _emscripten_request_pointerlock, _emscripten_sample_gamepad_data, _emscripten_set_beforeunload_callback_on_thread, _emscripten_set_blur_callback_on_thread, _emscripten_set_element_css_size, _emscripten_set_focus_callback_on_thread, _emscripten_set_fullscreenchange_callback_on_thread, _emscripten_set_gamepadconnected_callback_on_thread, _emscripten_set_gamepaddisconnected_callback_on_thread, _emscripten_set_keydown_callback_on_thread, _emscripten_set_keypress_callback_on_thread, _emscripten_set_keyup_callback_on_thread, _emscripten_set_mousedown_callback_on_thread, _emscripten_set_mouseenter_callback_on_thread, _emscripten_set_mouseleave_callback_on_thread, _emscripten_set_mousemove_callback_on_thread, _emscripten_set_mouseup_callback_on_thread, _emscripten_set_pointerlockchange_callback_on_thread, _emscripten_set_resize_callback_on_thread, _emscripten_set_touchcancel_callback_on_thread, _emscripten_set_touchend_callback_on_thread, _emscripten_set_touchmove_callback_on_thread, _emscripten_set_touchstart_callback_on_thread, _emscripten_set_visibilitychange_callback_on_thread, _emscripten_set_wheel_callback_on_thread, _emscripten_set_window_title, _environ_get, _environ_sizes_get, _fd_close, _fd_read, _fd_seek, _fd_write ];
 
 var ASM_CONSTS = {
-  1948785: $0 => {
+  1949809: $0 => {
     var str = UTF8ToString($0) + "\n\n" + "Abort/Retry/Ignore/AlwaysIgnore? [ariA] :";
     var reply = window.prompt(str, "i");
     if (reply === null) {
@@ -14074,10 +14096,10 @@ var ASM_CONSTS = {
     }
     return allocate(intArrayFromString(reply), "i8", ALLOC_NORMAL);
   },
-  1949010: ($0, $1) => {
+  1950034: ($0, $1) => {
     alert(UTF8ToString($0) + "\n\n" + UTF8ToString($1));
   },
-  1949067: () => {
+  1950091: () => {
     if (typeof (AudioContext) !== "undefined") {
       return true;
     } else if (typeof (webkitAudioContext) !== "undefined") {
@@ -14085,7 +14107,7 @@ var ASM_CONSTS = {
     }
     return false;
   },
-  1949214: () => {
+  1950238: () => {
     if ((typeof (navigator.mediaDevices) !== "undefined") && (typeof (navigator.mediaDevices.getUserMedia) !== "undefined")) {
       return true;
     } else if (typeof (navigator.webkitGetUserMedia) !== "undefined") {
@@ -14093,7 +14115,7 @@ var ASM_CONSTS = {
     }
     return false;
   },
-  1949448: $0 => {
+  1950472: $0 => {
     if (typeof (Module["SDL2"]) === "undefined") {
       Module["SDL2"] = {};
     }
@@ -14115,11 +14137,11 @@ var ASM_CONSTS = {
     }
     return SDL2.audioContext === undefined ? -1 : 0;
   },
-  1949941: () => {
+  1950965: () => {
     var SDL2 = Module["SDL2"];
     return SDL2.audioContext.sampleRate;
   },
-  1950009: ($0, $1, $2, $3) => {
+  1951033: ($0, $1, $2, $3) => {
     var SDL2 = Module["SDL2"];
     var have_microphone = function(stream) {
       if (SDL2.capture.silenceTimer !== undefined) {
@@ -14160,7 +14182,7 @@ var ASM_CONSTS = {
       }, have_microphone, no_microphone);
     }
   },
-  1951661: ($0, $1, $2, $3) => {
+  1952685: ($0, $1, $2, $3) => {
     var SDL2 = Module["SDL2"];
     SDL2.audio.scriptProcessorNode = SDL2.audioContext["createScriptProcessor"]($1, 0, $0);
     SDL2.audio.scriptProcessorNode["onaudioprocess"] = function(e) {
@@ -14172,7 +14194,7 @@ var ASM_CONSTS = {
     };
     SDL2.audio.scriptProcessorNode["connect"](SDL2.audioContext["destination"]);
   },
-  1952071: ($0, $1) => {
+  1953095: ($0, $1) => {
     var SDL2 = Module["SDL2"];
     var numChannels = SDL2.capture.currentCaptureBuffer.numberOfChannels;
     for (var c = 0; c < numChannels; ++c) {
@@ -14191,7 +14213,7 @@ var ASM_CONSTS = {
       }
     }
   },
-  1952676: ($0, $1) => {
+  1953700: ($0, $1) => {
     var SDL2 = Module["SDL2"];
     var numChannels = SDL2.audio.currentOutputBuffer["numberOfChannels"];
     for (var c = 0; c < numChannels; ++c) {
@@ -14204,7 +14226,7 @@ var ASM_CONSTS = {
       }
     }
   },
-  1953156: $0 => {
+  1954180: $0 => {
     var SDL2 = Module["SDL2"];
     if ($0) {
       if (SDL2.capture.silenceTimer !== undefined) {
@@ -14242,7 +14264,7 @@ var ASM_CONSTS = {
       SDL2.audioContext = undefined;
     }
   },
-  1954328: ($0, $1, $2) => {
+  1955352: ($0, $1, $2) => {
     var w = $0;
     var h = $1;
     var pixels = $2;
@@ -14313,7 +14335,7 @@ var ASM_CONSTS = {
     }
     SDL2.ctx.putImageData(SDL2.image, 0, 0);
   },
-  1955797: ($0, $1, $2, $3, $4) => {
+  1956821: ($0, $1, $2, $3, $4) => {
     var w = $0;
     var h = $1;
     var hot_x = $2;
@@ -14350,19 +14372,19 @@ var ASM_CONSTS = {
     stringToUTF8(url, urlBuf, url.length + 1);
     return urlBuf;
   },
-  1956786: $0 => {
+  1957810: $0 => {
     if (Module["canvas"]) {
       Module["canvas"].style["cursor"] = UTF8ToString($0);
     }
   },
-  1956869: () => {
+  1957893: () => {
     if (Module["canvas"]) {
       Module["canvas"].style["cursor"] = "none";
     }
   },
-  1956938: () => window.innerWidth,
-  1956968: () => window.innerHeight,
-  1956999: $0 => {
+  1957962: () => window.innerWidth,
+  1957992: () => window.innerHeight,
+  1958023: $0 => {
     try {
       const context = GL.getContext($0);
       if (!context) {
@@ -14465,7 +14487,6 @@ function assignWasmImports() {
     /** @export */ _emval_decref: __emval_decref,
     /** @export */ _emval_get_global: __emval_get_global,
     /** @export */ _emval_get_property: __emval_get_property,
-    /** @export */ _emval_incref: __emval_incref,
     /** @export */ _emval_invoke: __emval_invoke,
     /** @export */ _emval_new_cstring: __emval_new_cstring,
     /** @export */ _emval_run_destructors: __emval_run_destructors,
