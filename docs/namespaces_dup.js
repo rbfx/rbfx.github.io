@@ -309,6 +309,7 @@ var namespaces_dup =
       [ "IKLegSolver", "class_urho3_d_1_1_i_k_leg_solver.html", "class_urho3_d_1_1_i_k_leg_solver" ],
       [ "IKLimbSolver", "class_urho3_d_1_1_i_k_limb_solver.html", "class_urho3_d_1_1_i_k_limb_solver" ],
       [ "IKRotateTo", "class_urho3_d_1_1_i_k_rotate_to.html", "class_urho3_d_1_1_i_k_rotate_to" ],
+      [ "IKSolverSettings", "struct_urho3_d_1_1_i_k_solver_settings.html", "struct_urho3_d_1_1_i_k_solver_settings" ],
       [ "IKSolver", "class_urho3_d_1_1_i_k_solver.html", "class_urho3_d_1_1_i_k_solver" ],
       [ "IKSolverComponent", "class_urho3_d_1_1_i_k_solver_component.html", "class_urho3_d_1_1_i_k_solver_component" ],
       [ "IKSpineSolver", "class_urho3_d_1_1_i_k_spine_solver.html", "class_urho3_d_1_1_i_k_spine_solver" ],

@@ -403,7 +403,9 @@ var hierarchy =
     [ "Urho3D::IKEyeChain", "class_urho3_d_1_1_i_k_eye_chain.html", null ],
     [ "Urho3D::IKNode", "struct_urho3_d_1_1_i_k_node.html", null ],
     [ "Urho3D::IKNodeSegment", "struct_urho3_d_1_1_i_k_node_segment.html", null ],
-    [ "Urho3D::IKSettings", "struct_urho3_d_1_1_i_k_settings.html", null ],
+    [ "Urho3D::IKSettings", "struct_urho3_d_1_1_i_k_settings.html", [
+      [ "Urho3D::IKSolverSettings", "struct_urho3_d_1_1_i_k_solver_settings.html", null ]
+    ] ],
     [ "Urho3D::IKTrigonometricChain", "class_urho3_d_1_1_i_k_trigonometric_chain.html", null ],
     [ "Urho3D::ImageMipMapParams", "struct_urho3_d_1_1_image_mip_map_params.html", null ],
     [ "Diligent::ImGuiDiligentRenderer", null, [

@@ -161,14 +161,14 @@ var NAVTREEINDEX =
 "struct_urho3_d_1_1_console_1_1_log_entry.html#a39bd6aaa5d462d53aa2a8030ad8425e7",
 "struct_urho3_d_1_1_detail_1_1_enum_string_caster_3_01unsigned_01_4.html",
 "struct_urho3_d_1_1_geometry_buffer_preprocess_settings.html#a721f5933e127b46ceef48bf3b8e78966",
-"struct_urho3_d_1_1_key_frame_set.html#a1b56afb7bc2f2a679c1c7408cf60296a",
-"struct_urho3_d_1_1_lightmap_geometry_baking_scene.html#a3ca00dcc8429257f1cdedb0c59ae631f",
-"struct_urho3_d_1_1_navigation_path_point.html#a06946288e67c1990193f4637be138d8e",
-"struct_urho3_d_1_1_physics_raycast_result.html#a37c126b5444e0e8bc1e063c719ca86b9",
-"struct_urho3_d_1_1_render_pass_traits.html#a0436d54bd85016064fc084efb7257021",
-"struct_urho3_d_1_1_source_batch2_d.html#a974baf67b6ec836b721fd079e7295676",
-"struct_urho3_d_1_1_text_params3_d.html#a07d1f61d68601b09bc7d2a170268fab4",
-"struct_urho3_d_1_1_vertex_buffer_morph.html"
+"struct_urho3_d_1_1_joystick_state.html#ae680d7db8a0bd70d3765a0d8ac2aca10",
+"struct_urho3_d_1_1_lightmap_charting_settings.html#afc8c3edc70e7c56aea4edfd60f9b8469",
+"struct_urho3_d_1_1_navigation_geometry_info.html#a82964b967f5f7384c993131994bc0610",
+"struct_urho3_d_1_1_particle_graph_span.html#aa3cb3f1a0534410ecc0bca4ddcb4ed43",
+"struct_urho3_d_1_1_render_buffer_params.html",
+"struct_urho3_d_1_1_source_batch2_d.html#a0efe73f0023d07691036b9fabf17086a",
+"struct_urho3_d_1_1_tetrahedron.html#ae459df021947a99bf01091c49e9bd480",
+"struct_urho3_d_1_1_vertex_buffer_desc.html#a802087ef0821500e028b0087ae4b3c9d"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

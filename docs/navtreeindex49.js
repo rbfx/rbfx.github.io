@@ -1,8 +1,8 @@
 var NAVTREEINDEX49 =
 {
-"class_urho3_d_1_1_obstacle.html#af408619259d941fb592ba22f88561c6e":[5,0,2,398,4],
-"class_urho3_d_1_1_obstacle.html#af80a0a0086a6a54717a9c5f8c3328ceb":[4,0,0,399,3],
-"class_urho3_d_1_1_obstacle.html#af80a0a0086a6a54717a9c5f8c3328ceb":[5,0,2,398,3],
+"class_urho3_d_1_1_obstacle.html#af408619259d941fb592ba22f88561c6e":[5,0,2,399,4],
+"class_urho3_d_1_1_obstacle.html#af80a0a0086a6a54717a9c5f8c3328ceb":[4,0,0,400,3],
+"class_urho3_d_1_1_obstacle.html#af80a0a0086a6a54717a9c5f8c3328ceb":[5,0,2,399,3],
 "class_urho3_d_1_1_occlusion_buffer.html":[4,0,0,215],
 "class_urho3_d_1_1_occlusion_buffer.html":[5,0,2,214],
 "class_urho3_d_1_1_occlusion_buffer.html#a09565728fbc7928b30a7e6519a0b3caa":[4,0,0,215,26],

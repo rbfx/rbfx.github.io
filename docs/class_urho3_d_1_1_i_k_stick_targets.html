@@ -139,8 +139,8 @@ const Vector3 &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetBas
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>Initialize</b> (IKNodeCache &amp;nodeCache)</td></tr>
 <tr class="memitem:a7f6225bf2047e006576e5d614c8e9382 inherit pub_methods_class_urho3_d_1_1_i_k_solver_component" id="r_a7f6225bf2047e006576e5d614c8e9382"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>NotifyPositionsReady</b> ()</td></tr>
-<tr class="memitem:ab78cbed65f4b2d4504165c8799222e7e inherit pub_methods_class_urho3_d_1_1_i_k_solver_component" id="r_ab78cbed65f4b2d4504165c8799222e7e"><td class="memItemLeft" align="right" valign="top">
-void&#160;</td><td class="memItemRight" valign="bottom"><b>Solve</b> (const <a class="el" href="struct_urho3_d_1_1_i_k_settings.html">IKSettings</a> &amp;settings, float timeStep)</td></tr>
+<tr class="memitem:aee2699b7b849a994898c34340cda50eb inherit pub_methods_class_urho3_d_1_1_i_k_solver_component" id="r_aee2699b7b849a994898c34340cda50eb"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Solve</b> (const <a class="el" href="struct_urho3_d_1_1_i_k_solver_settings.html">IKSolverSettings</a> &amp;settings, float timeStep)</td></tr>
 <tr class="memitem:afe18d0c3bcc709633365ab94033cd702 inherit pub_methods_class_urho3_d_1_1_i_k_solver_component" id="r_afe18d0c3bcc709633365ab94033cd702"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateWorldOrigin</b> (const IntVector3 &amp;oldOrigin, const IntVector3 &amp;newOrigin, const IntVector3 &amp;delta)</td></tr>
 <tr class="memitem:a1f662cd996b80fac8ef6e9640c08fe71 inherit pub_methods_class_urho3_d_1_1_i_k_solver_component" id="r_a1f662cd996b80fac8ef6e9640c08fe71"><td class="memItemLeft" align="right" valign="top">
@@ -446,7 +446,7 @@ Protected Member Functions</h2></td></tr>
 <tr id="pro-methods-0" class="groupHeader"><td colspan="2"><div class="groupHeader"></div></td></tr>
 <tr class="memitem:a14c40179e5831ab05800c7bc5b53b271" id="r_a14c40179e5831ab05800c7bc5b53b271"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a14c40179e5831ab05800c7bc5b53b271">InitializeNodes</a> (IKNodeCache &amp;nodeCache) override</td></tr>
 <tr class="memitem:a26d36a8f783859fa2bc694525c1bf4d2" id="r_a26d36a8f783859fa2bc694525c1bf4d2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a26d36a8f783859fa2bc694525c1bf4d2">UpdateChainLengths</a> (const <a class="el" href="struct_urho3_d_1_1_transform.html">Transform</a> &amp;inverseLocalFrameOfReference) override</td></tr>
-<tr class="memitem:aa26afad23c005fa2e4943993fdd64c75" id="r_aa26afad23c005fa2e4943993fdd64c75"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa26afad23c005fa2e4943993fdd64c75">SolveInternal</a> (const <a class="el" href="struct_urho3_d_1_1_transform.html">Transform</a> &amp;frameOfReference, const <a class="el" href="struct_urho3_d_1_1_i_k_settings.html">IKSettings</a> &amp;settings, float timeStep) override</td></tr>
+<tr class="memitem:ac5bed9700199c4743cc3bc50cd728919" id="r_ac5bed9700199c4743cc3bc50cd728919"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac5bed9700199c4743cc3bc50cd728919">SolveInternal</a> (const <a class="el" href="struct_urho3_d_1_1_transform.html">Transform</a> &amp;frameOfReference, const <a class="el" href="struct_urho3_d_1_1_i_k_solver_settings.html">IKSolverSettings</a> &amp;settings, float timeStep) override</td></tr>
 <tr class="memitem:ab2611394b03dc543bf69f7edaf5cfa08" id="r_ab2611394b03dc543bf69f7edaf5cfa08"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab2611394b03dc543bf69f7edaf5cfa08">UpdateWorldOriginInternal</a> (const Vector3 &amp;delta) override</td></tr>
 <tr class="inherit_header pro_methods_class_urho3_d_1_1_i_k_solver_component"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_methods_class_urho3_d_1_1_i_k_solver_component')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Member Functions inherited from <a class="el" href="class_urho3_d_1_1_i_k_solver_component.html">Urho3D::IKSolverComponent</a></td></tr>
 <tr class="memitem:aab1e646e08ac73a59566472cdbc5252a inherit pro_methods_class_urho3_d_1_1_i_k_solver_component" id="r_aab1e646e08ac73a59566472cdbc5252a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_urho3_d_1_1_i_k_solver_component.html#aab1e646e08ac73a59566472cdbc5252a">OnNodeSet</a> (Node *previousNode, Node *currentNode) override</td></tr>
@@ -682,8 +682,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>temporary_</b></td></
 
 </div>
 </div>
-<a id="aa26afad23c005fa2e4943993fdd64c75" name="aa26afad23c005fa2e4943993fdd64c75"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa26afad23c005fa2e4943993fdd64c75">&#9670;&#160;</a></span>SolveInternal()</h2>
+<a id="ac5bed9700199c4743cc3bc50cd728919" name="ac5bed9700199c4743cc3bc50cd728919"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5bed9700199c4743cc3bc50cd728919">&#9670;&#160;</a></span>SolveInternal()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -699,7 +699,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>temporary_</b></td></
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="struct_urho3_d_1_1_i_k_settings.html">IKSettings</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>settings</em></span>, </td>
+          <td class="paramtype">const <a class="el" href="struct_urho3_d_1_1_i_k_solver_settings.html">IKSolverSettings</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>settings</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
