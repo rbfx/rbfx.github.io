@@ -72,20 +72,21 @@ Inheritance diagram for Urho3D::NetworkBehavior:</div>
  <div class="center">
   <img src="class_urho3_d_1_1_network_behavior.png" usemap="#Urho3D_3A_3ANetworkBehavior_map" alt=""/>
   <map id="Urho3D_3A_3ANetworkBehavior_map" name="Urho3D_3A_3ANetworkBehavior_map">
-<area href="class_urho3_d_1_1_component.html" alt="Urho3D::Component" shape="rect" coords="533,168,760,192"/>
-<area href="class_urho3_d_1_1_network_callback.html" title="Aggregate network-related callbacks used by NetworkObject and NetworkBehavior." alt="Urho3D::NetworkCallback" shape="rect" coords="888,168,1115,192"/>
-<area href="class_urho3_d_1_1_serializable.html" title="Base class for objects with automatic serialization through attributes." alt="Urho3D::Serializable" shape="rect" coords="533,112,760,136"/>
-<area href="class_urho3_d_1_1_server_network_callback.html" alt="Urho3D::ServerNetworkCallback" shape="rect" coords="770,112,997,136"/>
-<area href="class_urho3_d_1_1_client_network_callback.html" alt="Urho3D::ClientNetworkCallback" shape="rect" coords="1007,112,1234,136"/>
-<area href="class_urho3_d_1_1_object.html" alt="Urho3D::Object" shape="rect" coords="533,56,760,80"/>
-<area href="class_urho3_d_1_1_ref_counted.html" title="Base class for intrusively reference-counted objects. These are noncopyable and non-assignable." alt="Urho3D::RefCounted" shape="rect" coords="533,0,760,24"/>
-<area href="class_urho3_d_1_1_base_feedback_behavior.html" title="Base class for behavior that sends data (e.g. user input) back to the server. Unreliable." alt="Urho3D::BaseFeedbackBehavior&lt; T &gt;" shape="rect" coords="0,280,227,304"/>
-<area href="class_urho3_d_1_1_filtered_by_distance.html" alt="Urho3D::FilteredByDistance" shape="rect" coords="237,280,464,304"/>
-<area href="class_urho3_d_1_1_filtered_by_owner.html" alt="Urho3D::FilteredByOwner" shape="rect" coords="474,280,701,304"/>
-<area href="class_urho3_d_1_1_replicated_animation.html" title="Behavior that replicates animation over network." alt="Urho3D::ReplicatedAnimation" shape="rect" coords="711,280,938,304"/>
-<area href="class_urho3_d_1_1_replicated_parent.html" title="Behavior that replicates current parent network object." alt="Urho3D::ReplicatedParent" shape="rect" coords="948,280,1175,304"/>
-<area href="class_urho3_d_1_1_replicated_transform.html" title="Behavior that replicates transform of the node." alt="Urho3D::ReplicatedTransform" shape="rect" coords="1185,280,1412,304"/>
-<area href="class_urho3_d_1_1_tracked_animated_model.html" title="Behavior that tracks bone transforms of AnimatedModel on server. Not implemented on client." alt="Urho3D::TrackedAnimatedModel" shape="rect" coords="1422,280,1649,304"/>
+<area href="class_urho3_d_1_1_component.html" alt="Urho3D::Component" shape="rect" coords="0,168,420,192"/>
+<area href="class_urho3_d_1_1_network_callback.html" title="Aggregate network-related callbacks used by NetworkObject and NetworkBehavior." alt="Urho3D::NetworkCallback" shape="rect" coords="645,168,1065,192"/>
+<area href="class_urho3_d_1_1_serializable.html" title="Base class for objects with automatic serialization through attributes." alt="Urho3D::Serializable" shape="rect" coords="0,112,420,136"/>
+<area href="class_urho3_d_1_1_server_network_callback.html" alt="Urho3D::ServerNetworkCallback" shape="rect" coords="430,112,850,136"/>
+<area href="class_urho3_d_1_1_client_network_callback.html" alt="Urho3D::ClientNetworkCallback" shape="rect" coords="860,112,1280,136"/>
+<area href="class_urho3_d_1_1_object.html" alt="Urho3D::Object" shape="rect" coords="0,56,420,80"/>
+<area href="class_urho3_d_1_1_ref_counted.html" title="Base class for intrusively reference-counted objects. These are noncopyable and non-assignable." alt="Urho3D::RefCounted" shape="rect" coords="0,0,420,24"/>
+<area href="class_urho3_d_1_1_base_feedback_behavior.html" alt="Urho3D::BaseFeedbackBehavior&lt; PredictedKinematicControllerFrame &gt;" shape="rect" coords="752,280,1172,304"/>
+<area href="class_urho3_d_1_1_base_feedback_behavior.html" title="Base class for behavior that sends data (e.g. user input) back to the server. Unreliable." alt="Urho3D::BaseFeedbackBehavior&lt; T &gt;" shape="rect" coords="752,336,1172,360"/>
+<area href="class_urho3_d_1_1_filtered_by_distance.html" alt="Urho3D::FilteredByDistance" shape="rect" coords="752,392,1172,416"/>
+<area href="class_urho3_d_1_1_filtered_by_owner.html" alt="Urho3D::FilteredByOwner" shape="rect" coords="752,448,1172,472"/>
+<area href="class_urho3_d_1_1_replicated_animation.html" title="Behavior that replicates animation over network." alt="Urho3D::ReplicatedAnimation" shape="rect" coords="752,504,1172,528"/>
+<area href="class_urho3_d_1_1_replicated_parent.html" title="Behavior that replicates current parent network object." alt="Urho3D::ReplicatedParent" shape="rect" coords="752,560,1172,584"/>
+<area href="class_urho3_d_1_1_replicated_transform.html" title="Behavior that replicates transform of the node." alt="Urho3D::ReplicatedTransform" shape="rect" coords="752,616,1172,640"/>
+<area href="class_urho3_d_1_1_tracked_animated_model.html" title="Behavior that tracks bone transforms of AnimatedModel on server. Not implemented on client." alt="Urho3D::TrackedAnimatedModel" shape="rect" coords="752,672,1172,696"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -438,9 +439,7 @@ Protected Member Functions</h2></td></tr>
 <tr class="memitem:abbd5b600c3a004defcb4eb393f855de6 inherit pro_methods_class_urho3_d_1_1_component" id="r_abbd5b600c3a004defcb4eb393f855de6"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>SetNode</b> (Node *node)</td></tr>
 <tr class="memdesc:abbd5b600c3a004defcb4eb393f855de6 inherit pro_methods_class_urho3_d_1_1_component"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set scene node. Called by Node when creating the component. <br /></td></tr>
-<tr class="memitem:a75922f91ae1ee7376aaf1b2e0c0cc84c inherit pro_methods_class_urho3_d_1_1_component" id="r_a75922f91ae1ee7376aaf1b2e0c0cc84c"><td class="memItemLeft" align="right" valign="top">
-<a class="el" href="class_urho3_d_1_1_component.html#a8fcb1334e846b73e7825777e0ffbd2d5">Component</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetFixedUpdateSource</b> ()</td></tr>
-<tr class="memdesc:a75922f91ae1ee7376aaf1b2e0c0cc84c inherit pro_methods_class_urho3_d_1_1_component"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a component from the scene root that sends out fixed update events (either <a class="el" href="class_urho3_d_1_1_physics_world.html" title="Physics simulation world component. Should be added only to the root scene node.">PhysicsWorld</a> or <a class="el" href="class_urho3_d_1_1_physics_world2_d.html" title="2D physics simulation world component. Should be added only to the root scene node.">PhysicsWorld2D</a>). Return null if neither exists. <br /></td></tr>
+<tr class="memitem:a1d3ffd92a2a26df2a4b8431c25305e21 inherit pro_methods_class_urho3_d_1_1_component" id="r_a1d3ffd92a2a26df2a4b8431c25305e21"><td class="memItemLeft" align="right" valign="top">URHO3D_DEPRECATED Scene *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_urho3_d_1_1_component.html#a1d3ffd92a2a26df2a4b8431c25305e21">GetFixedUpdateSource</a> ()</td></tr>
 <tr class="memitem:af908546af61d16a0ac497fdad2ed42f2 inherit pro_methods_class_urho3_d_1_1_component" id="r_af908546af61d16a0ac497fdad2ed42f2"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>DoAutoRemove</b> (AutoRemoveMode mode)</td></tr>
 <tr class="memdesc:af908546af61d16a0ac497fdad2ed42f2 inherit pro_methods_class_urho3_d_1_1_component"><td class="mdescLeft">&#160;</td><td class="mdescRight">Perform autoremove. Called by subclasses. Caller should keep a weak pointer to itself to check whether was actually removed, and return immediately without further member operations in that case. <br /></td></tr>
@@ -555,6 +554,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>temporary_</b></td></
 <p>Handle scene being assigned. This may happen several times during the component's lifetime. Scene-wide subsystems and events are subscribed to here. </p>
 
 <p>Reimplemented from <a class="el" href="class_urho3_d_1_1_component.html#adf51a61ab4b9c0406e04ed2d69a9cc98">Urho3D::Component</a>.</p>
+
+<p>Reimplemented in <a class="el" href="class_urho3_d_1_1_predicted_kinematic_controller_base.html#adac0ec62882a355bb4690f06854a9609">Urho3D::PredictedKinematicControllerBase</a>.</p>
 
 </div>
 </div>

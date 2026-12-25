@@ -13,6 +13,7 @@ var class_urho3_d_1_1_geometry =
     [ "GetPrimitiveType", "class_urho3_d_1_1_geometry.html#a4bd221bf77289e0cca43265a9a292ed2", null ],
     [ "GetRawData", "class_urho3_d_1_1_geometry.html#a73989d83a9977932f8ae7f438a55aebf", null ],
     [ "GetRawDataShared", "class_urho3_d_1_1_geometry.html#a169a9b132238d4d5ff09a2e7baee0af9", null ],
+    [ "GetShapeData", "class_urho3_d_1_1_geometry.html#ae1776f6a726cdd373145fdc534c96c2c", null ],
     [ "GetVertexBuffer", "class_urho3_d_1_1_geometry.html#a9d554a232da2db8fb5f8f9e1df19a7d7", null ],
     [ "GetVertexBuffers", "class_urho3_d_1_1_geometry.html#a95721f60c1787a5e079290bffc00defc", null ],
     [ "GetVertexCount", "class_urho3_d_1_1_geometry.html#a83dab7be1e1ca752552d9fc4ad56b2d7", null ],

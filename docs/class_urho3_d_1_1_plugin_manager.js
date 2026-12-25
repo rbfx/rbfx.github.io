@@ -7,6 +7,7 @@ var class_urho3_d_1_1_plugin_manager =
     [ "AreLoadedPluginsOutOfDate", "class_urho3_d_1_1_plugin_manager.html#a965f3d6a30ce722877f0e25bf246ce01", null ],
     [ "Commit", "class_urho3_d_1_1_plugin_manager.html#a1985a142cc64cc3e13c0a546d13784a0", null ],
     [ "EnumerateLoadedModules", "class_urho3_d_1_1_plugin_manager.html#a6aec06babbffe0a16becbbd84e54e9db", null ],
+    [ "GetBinaryDirectories", "class_urho3_d_1_1_plugin_manager.html#aea21bb0bc631cae39e66dfdf4892e88d", null ],
     [ "GetDynamicPlugin", "class_urho3_d_1_1_plugin_manager.html#ac38626fe1fa8b179ed8cc979d6b4954c", null ],
     [ "GetLoadedPlugins", "class_urho3_d_1_1_plugin_manager.html#a54095a55c7261ea8e48b7caeda4f5a9a", null ],
     [ "GetMainPlugin", "class_urho3_d_1_1_plugin_manager.html#a6d78408ea0f1253c77833a857e65a9e9", null ],

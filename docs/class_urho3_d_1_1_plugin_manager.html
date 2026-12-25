@@ -114,6 +114,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsStarted</b> () cons
 <tr class="memitem:ae89321a89bb72c3ad4feec4ed9804576" id="r_ae89321a89bb72c3ad4feec4ed9804576"><td class="memItemLeft" align="right" valign="top"><a id="ae89321a89bb72c3ad4feec4ed9804576" name="ae89321a89bb72c3ad4feec4ed9804576"></a>
 const ea::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetOriginalBinaryDirectory</b> () const</td></tr>
 <tr class="memdesc:ae89321a89bb72c3ad4feec4ed9804576"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return original binary directory. <br /></td></tr>
+<tr class="memitem:aea21bb0bc631cae39e66dfdf4892e88d" id="r_aea21bb0bc631cae39e66dfdf4892e88d"><td class="memItemLeft" align="right" valign="top">const StringVector &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aea21bb0bc631cae39e66dfdf4892e88d">GetBinaryDirectories</a> () const</td></tr>
 <tr class="memitem:aec718beeae77da8cd5a1c0f58bbc89e5" id="r_aec718beeae77da8cd5a1c0f58bbc89e5"><td class="memItemLeft" align="right" valign="top"><a id="aec718beeae77da8cd5a1c0f58bbc89e5" name="aec718beeae77da8cd5a1c0f58bbc89e5"></a>
 const ea::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetTemporaryBinaryDirectory</b> () const</td></tr>
 <tr class="memdesc:aec718beeae77da8cd5a1c0f58bbc89e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return temporary binary directory, or main binary directory if temporary copies are disabled. <br /></td></tr>
@@ -359,6 +360,8 @@ ea::unordered_map&lt; ea::string, <a class="el" href="struct_urho3_d_1_1_plugin_
 <tr class="memitem:ae85fb60b7112e1ff1f7b500308b37889" id="r_ae85fb60b7112e1ff1f7b500308b37889"><td class="memItemLeft" align="right" valign="top">const bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae85fb60b7112e1ff1f7b500308b37889">enableAutoReload_</a> {}</td></tr>
 <tr class="memitem:aed43fc27f0edc64cc57e7ddb2acf0de8" id="r_aed43fc27f0edc64cc57e7ddb2acf0de8"><td class="memItemLeft" align="right" valign="top"><a id="aed43fc27f0edc64cc57e7ddb2acf0de8" name="aed43fc27f0edc64cc57e7ddb2acf0de8"></a>
 const ea::string&#160;</td><td class="memItemRight" valign="bottom"><b>binaryDirectory_</b></td></tr>
+<tr class="memitem:a7ed7a4999ae15ceb5195e1513abff45d" id="r_a7ed7a4999ae15ceb5195e1513abff45d"><td class="memItemLeft" align="right" valign="top"><a id="a7ed7a4999ae15ceb5195e1513abff45d" name="a7ed7a4999ae15ceb5195e1513abff45d"></a>
+const StringVector&#160;</td><td class="memItemRight" valign="bottom"><b>binaryDirectories_</b></td></tr>
 <tr class="memitem:a111b38d69921fe5ab7f5ac899aecbd04" id="r_a111b38d69921fe5ab7f5ac899aecbd04"><td class="memItemLeft" align="right" valign="top"><a id="a111b38d69921fe5ab7f5ac899aecbd04" name="a111b38d69921fe5ab7f5ac899aecbd04"></a>
 ea::string&#160;</td><td class="memItemRight" valign="bottom"><b>temporaryDirectoryBase_</b></td></tr>
 <tr class="memitem:abd4d3c5303850ead692fd84f44c89eb6" id="r_abd4d3c5303850ead692fd84f44c89eb6"><td class="memItemLeft" align="right" valign="top"><a id="abd4d3c5303850ead692fd84f44c89eb6" name="abd4d3c5303850ead692fd84f44c89eb6"></a>
@@ -399,6 +402,32 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Commit updates to the list of loaded plugins and to application status. This may be unsafe to call inside of the frame. Called automatically between frames. </p>
+
+</div>
+</div>
+<a id="aea21bb0bc631cae39e66dfdf4892e88d" name="aea21bb0bc631cae39e66dfdf4892e88d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea21bb0bc631cae39e66dfdf4892e88d">&#9670;&#160;</a></span>GetBinaryDirectories()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const StringVector &amp; Urho3D::PluginManager::GetBinaryDirectories </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Return all plugin directories: the program directory first, then the directories in EP_PLUGIN_PATHS. EP_PLUGIN_PATHS (option &ndash;plugin-paths) is a list separated by ';'. A plugin name resolves to the first directory that contains the file. </p>
 
 </div>
 </div>

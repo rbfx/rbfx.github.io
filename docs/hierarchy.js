@@ -195,6 +195,7 @@ var hierarchy =
     [ "Urho3D::ParticleGraphNodes::ClampInstance&lt; Value0, Value1 &gt;", "struct_urho3_d_1_1_particle_graph_nodes_1_1_clamp_instance.html", null ],
     [ "Urho3D::ParticleGraphNodes::ClampInstance&lt; float, float &gt;", "struct_urho3_d_1_1_particle_graph_nodes_1_1_clamp_instance_3_01float_00_01float_01_4.html", null ],
     [ "Urho3D::BaseFeedbackBehavior&lt; T &gt;::ClientData", "struct_urho3_d_1_1_base_feedback_behavior_1_1_client_data.html", null ],
+    [ "Urho3D::PredictedKinematicControllerBase::ClientData", "struct_urho3_d_1_1_predicted_kinematic_controller_base_1_1_client_data.html", null ],
     [ "Urho3D::ReplicatedAnimation::ClientData", "struct_urho3_d_1_1_replicated_animation_1_1_client_data.html", null ],
     [ "Urho3D::ReplicatedTransform::ClientData", "struct_urho3_d_1_1_replicated_transform_1_1_client_data.html", null ],
     [ "Urho3D::ReplicationManager::ClientData", "struct_urho3_d_1_1_replication_manager_1_1_client_data.html", null ],
@@ -202,6 +203,9 @@ var hierarchy =
     [ "Urho3D::ClientNetworkCallback", "class_urho3_d_1_1_client_network_callback.html", [
       [ "Urho3D::NetworkCallback", "class_urho3_d_1_1_network_callback.html", [
         [ "Urho3D::NetworkBehavior", "class_urho3_d_1_1_network_behavior.html", [
+          [ "Urho3D::BaseFeedbackBehavior< PredictedKinematicControllerFrame >", "class_urho3_d_1_1_base_feedback_behavior.html", [
+            [ "Urho3D::PredictedKinematicControllerBase", "class_urho3_d_1_1_predicted_kinematic_controller_base.html", null ]
+          ] ],
           [ "Urho3D::BaseFeedbackBehavior< T >", "class_urho3_d_1_1_base_feedback_behavior.html", null ],
           [ "Urho3D::FilteredByDistance", "class_urho3_d_1_1_filtered_by_distance.html", null ],
           [ "Urho3D::FilteredByOwner", "class_urho3_d_1_1_filtered_by_owner.html", null ],
@@ -628,6 +632,7 @@ var hierarchy =
     ] ],
     [ "Urho3D::Mutex", "class_urho3_d_1_1_mutex.html", null ],
     [ "Urho3D::NavAreaStub", "struct_urho3_d_1_1_nav_area_stub.html", null ],
+    [ "Urho3D::NavigationGeometryDesc", "struct_urho3_d_1_1_navigation_geometry_desc.html", null ],
     [ "Urho3D::NavigationGeometryInfo", "struct_urho3_d_1_1_navigation_geometry_info.html", null ],
     [ "Urho3D::NavigationPathPoint", "struct_urho3_d_1_1_navigation_path_point.html", null ],
     [ "Urho3D::ParticleGraphNodes::NegateInstance&lt; Value0, Value1 &gt;", "struct_urho3_d_1_1_particle_graph_nodes_1_1_negate_instance.html", null ],
@@ -824,6 +829,7 @@ var hierarchy =
     [ "Urho3D::PListValue", "class_urho3_d_1_1_p_list_value.html", null ],
     [ "Urho3D::PluginStack::PluginInfo", "struct_urho3_d_1_1_plugin_stack_1_1_plugin_info.html", null ],
     [ "Urho3D::Polyhedron", "class_urho3_d_1_1_polyhedron.html", null ],
+    [ "Urho3D::PredictedKinematicControllerFrame", "struct_urho3_d_1_1_predicted_kinematic_controller_frame.html", null ],
     [ "Urho3D::PrefabNormalizer", "class_urho3_d_1_1_prefab_normalizer.html", null ],
     [ "Urho3D::GLTFImporterSettings::PreviewSettings", "struct_urho3_d_1_1_g_l_t_f_importer_settings_1_1_preview_settings.html", null ],
     [ "Urho3D::PrioritySignal&lt; Signature, Priority, Sender &gt;", "class_urho3_d_1_1_priority_signal.html", null ],
@@ -1224,8 +1230,10 @@ var hierarchy =
             [ "Urho3D::OffMeshConnection", "class_urho3_d_1_1_off_mesh_connection.html", null ],
             [ "Urho3D::OutlineGroup", "class_urho3_d_1_1_outline_group.html", null ],
             [ "Urho3D::ParticleGraphEmitter", "class_urho3_d_1_1_particle_graph_emitter.html", null ],
-            [ "Urho3D::PhysicsWorld", "class_urho3_d_1_1_physics_world.html", null ],
             [ "Urho3D::PhysicsWorld2D", "class_urho3_d_1_1_physics_world2_d.html", null ],
+            [ "Urho3D::PhysicsWorldBase", "class_urho3_d_1_1_physics_world_base.html", [
+              [ "Urho3D::PhysicsWorld", "class_urho3_d_1_1_physics_world.html", null ]
+            ] ],
             [ "Urho3D::PrefabReference", "class_urho3_d_1_1_prefab_reference.html", null ],
             [ "Urho3D::RaycastVehicleWheel", "class_urho3_d_1_1_raycast_vehicle_wheel.html", null ],
             [ "Urho3D::RenderPipeline", "class_urho3_d_1_1_render_pipeline.html", [
@@ -2081,6 +2089,9 @@ var hierarchy =
     [ "Urho3D::Detail::WeakPtrBase&lt; Urho3D::Camera, Urho3D::Camera &gt;", "class_urho3_d_1_1_detail_1_1_weak_ptr_base.html", [
       [ "Urho3D::WeakPtr< Urho3D::Camera >", "class_urho3_d_1_1_weak_ptr.html", null ]
     ] ],
+    [ "Urho3D::Detail::WeakPtrBase&lt; Urho3D::Component, Urho3D::Component &gt;", "class_urho3_d_1_1_detail_1_1_weak_ptr_base.html", [
+      [ "Urho3D::WeakPtr< Urho3D::Component >", "class_urho3_d_1_1_weak_ptr.html", null ]
+    ] ],
     [ "Urho3D::Detail::WeakPtrBase&lt; Urho3D::Constraint2D, Urho3D::Constraint2D &gt;", "class_urho3_d_1_1_detail_1_1_weak_ptr_base.html", [
       [ "Urho3D::WeakPtr< Urho3D::Constraint2D >", "class_urho3_d_1_1_weak_ptr.html", null ]
     ] ],
@@ -2147,6 +2158,9 @@ var hierarchy =
     [ "Urho3D::Detail::WeakPtrBase&lt; Urho3D::PhysicsWorld2D, Urho3D::PhysicsWorld2D &gt;", "class_urho3_d_1_1_detail_1_1_weak_ptr_base.html", [
       [ "Urho3D::WeakPtr< Urho3D::PhysicsWorld2D >", "class_urho3_d_1_1_weak_ptr.html", null ]
     ] ],
+    [ "Urho3D::Detail::WeakPtrBase&lt; Urho3D::PhysicsWorldBase, Urho3D::PhysicsWorldBase &gt;", "class_urho3_d_1_1_detail_1_1_weak_ptr_base.html", [
+      [ "Urho3D::WeakPtr< Urho3D::PhysicsWorldBase >", "class_urho3_d_1_1_weak_ptr.html", null ]
+    ] ],
     [ "Urho3D::Detail::WeakPtrBase&lt; Urho3D::Plugin, Urho3D::Plugin &gt;", "class_urho3_d_1_1_detail_1_1_weak_ptr_base.html", [
       [ "Urho3D::WeakPtr< Urho3D::Plugin >", "class_urho3_d_1_1_weak_ptr.html", null ]
     ] ],
@@ -2173,6 +2187,9 @@ var hierarchy =
     ] ],
     [ "Urho3D::Detail::WeakPtrBase&lt; Urho3D::RenderSurface, Urho3D::RenderSurface &gt;", "class_urho3_d_1_1_detail_1_1_weak_ptr_base.html", [
       [ "Urho3D::WeakPtr< Urho3D::RenderSurface >", "class_urho3_d_1_1_weak_ptr.html", null ]
+    ] ],
+    [ "Urho3D::Detail::WeakPtrBase&lt; Urho3D::ReplicatedTransform, Urho3D::ReplicatedTransform &gt;", "class_urho3_d_1_1_detail_1_1_weak_ptr_base.html", [
+      [ "Urho3D::WeakPtr< Urho3D::ReplicatedTransform >", "class_urho3_d_1_1_weak_ptr.html", null ]
     ] ],
     [ "Urho3D::Detail::WeakPtrBase&lt; Urho3D::ReplicationManager, Urho3D::ReplicationManager &gt;", "class_urho3_d_1_1_detail_1_1_weak_ptr_base.html", [
       [ "Urho3D::WeakPtr< Urho3D::ReplicationManager >", "class_urho3_d_1_1_weak_ptr.html", null ]

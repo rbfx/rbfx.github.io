@@ -97,6 +97,7 @@ Public Member Functions</h2></td></tr>
 &#160;</td><td class="memItemRight" valign="bottom"><b>Plugin</b> (Context *context)</td></tr>
 <tr class="memitem:a2a47fdceb385e05e75533a6cdc00c8c3 inherit pub_methods_class_urho3_d_1_1_plugin" id="r_a2a47fdceb385e05e75533a6cdc00c8c3"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>SetPluginName</b> (const ea::string &amp;name)</td></tr>
+<tr class="memitem:a51884f3cca96b309221d9618a625e9dd inherit pub_methods_class_urho3_d_1_1_plugin" id="r_a51884f3cca96b309221d9618a625e9dd"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_urho3_d_1_1_plugin.html#a51884f3cca96b309221d9618a625e9dd">IsReloadSupported</a> () const</td></tr>
 <tr class="memitem:ad87e13bf3499d162ecd92ea91a9150c3 inherit pub_methods_class_urho3_d_1_1_plugin" id="r_ad87e13bf3499d162ecd92ea91a9150c3"><td class="memItemLeft" align="right" valign="top">
 virtual ea::string&#160;</td><td class="memItemRight" valign="bottom"><b>GetDefaultCategory</b> () const</td></tr>
 <tr class="memdesc:ad87e13bf3499d162ecd92ea91a9150c3 inherit pub_methods_class_urho3_d_1_1_plugin"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return default object category for the plugin. <br /></td></tr>
@@ -297,6 +298,10 @@ Protected Member Functions</h2></td></tr>
 <tr class="memdesc:a58719d4fc0f6026cc0b62a45565ffc31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called on <a class="el" href="class_urho3_d_1_1_plugin.html#ab24dea4066621ef18af6e86e48eccd0e" title="Suspend application. It&#39;s highly recommended to release all plugin-related objects here.">SuspendApplication()</a>.  <br /></td></tr>
 <tr class="memitem:ab98a6f84def0826b30c2127c227e8f8c" id="r_ab98a6f84def0826b30c2127c227e8f8c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab98a6f84def0826b30c2127c227e8f8c">Resume</a> (<a class="el" href="class_urho3_d_1_1_archive.html">Archive</a> *input, bool differentVersion) override</td></tr>
 <tr class="memdesc:ab98a6f84def0826b30c2127c227e8f8c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called on <a class="el" href="class_urho3_d_1_1_plugin.html#a02b6719a2d5b80eed7c1dc874c862a10" title="Resume application. Archive may be null if it wasn&#39;t serialized before.">ResumeApplication()</a>.  <br /></td></tr>
+<tr class="inherit_header pro_methods_class_urho3_d_1_1_plugin"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_methods_class_urho3_d_1_1_plugin')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Member Functions inherited from <a class="el" href="class_urho3_d_1_1_plugin.html">Urho3D::Plugin</a></td></tr>
+<tr class="memitem:a3f6c66c523974885da688e2386cd8568 inherit pro_methods_class_urho3_d_1_1_plugin" id="r_a3f6c66c523974885da688e2386cd8568"><td class="memItemLeft" align="right" valign="top">
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>Shutdown</b> ()</td></tr>
+<tr class="memdesc:a3f6c66c523974885da688e2386cd8568 inherit pro_methods_class_urho3_d_1_1_plugin"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called on <a class="el" href="class_urho3_d_1_1_plugin.html#ae275a5faee77b00a4ffd2a3e963ed072" title="Prepare object for destruction.">Dispose()</a>. <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>

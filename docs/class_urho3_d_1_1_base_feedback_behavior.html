@@ -434,8 +434,7 @@ Static Public Attributes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
-<tr class="memitem:a2975925b224adb5dc5a68b68d5b1da87" id="r_a2975925b224adb5dc5a68b68d5b1da87"><td class="memItemLeft" align="right" valign="top"><a id="a2975925b224adb5dc5a68b68d5b1da87" name="a2975925b224adb5dc5a68b68d5b1da87"></a>
-virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>OnServerFrameBegin</b> (NetworkFrame serverFrame)</td></tr>
+<tr class="memitem:a2975925b224adb5dc5a68b68d5b1da87" id="r_a2975925b224adb5dc5a68b68d5b1da87"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2975925b224adb5dc5a68b68d5b1da87">OnServerFrameBegin</a> (NetworkFrame serverFrame)</td></tr>
 <tr class="memitem:afec4ea4d5e701267ed105d2cb1bc7d6b" id="r_afec4ea4d5e701267ed105d2cb1bc7d6b"><td class="memItemLeft" align="right" valign="top"><a id="afec4ea4d5e701267ed105d2cb1bc7d6b" name="afec4ea4d5e701267ed105d2cb1bc7d6b"></a>
 virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ApplyPayload</b> (const T &amp;payload)=0</td></tr>
 <tr class="memitem:ae9b60b35db180cb01c532d531525a39d" id="r_ae9b60b35db180cb01c532d531525a39d"><td class="memItemLeft" align="right" valign="top"><a id="ae9b60b35db180cb01c532d531525a39d" name="ae9b60b35db180cb01c532d531525a39d"></a>
@@ -455,9 +454,7 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ReadPayload</
 <tr class="memitem:abbd5b600c3a004defcb4eb393f855de6 inherit pro_methods_class_urho3_d_1_1_component" id="r_abbd5b600c3a004defcb4eb393f855de6"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>SetNode</b> (Node *node)</td></tr>
 <tr class="memdesc:abbd5b600c3a004defcb4eb393f855de6 inherit pro_methods_class_urho3_d_1_1_component"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set scene node. Called by Node when creating the component. <br /></td></tr>
-<tr class="memitem:a75922f91ae1ee7376aaf1b2e0c0cc84c inherit pro_methods_class_urho3_d_1_1_component" id="r_a75922f91ae1ee7376aaf1b2e0c0cc84c"><td class="memItemLeft" align="right" valign="top">
-<a class="el" href="class_urho3_d_1_1_component.html#a8fcb1334e846b73e7825777e0ffbd2d5">Component</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetFixedUpdateSource</b> ()</td></tr>
-<tr class="memdesc:a75922f91ae1ee7376aaf1b2e0c0cc84c inherit pro_methods_class_urho3_d_1_1_component"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a component from the scene root that sends out fixed update events (either <a class="el" href="class_urho3_d_1_1_physics_world.html" title="Physics simulation world component. Should be added only to the root scene node.">PhysicsWorld</a> or <a class="el" href="class_urho3_d_1_1_physics_world2_d.html" title="2D physics simulation world component. Should be added only to the root scene node.">PhysicsWorld2D</a>). Return null if neither exists. <br /></td></tr>
+<tr class="memitem:a1d3ffd92a2a26df2a4b8431c25305e21 inherit pro_methods_class_urho3_d_1_1_component" id="r_a1d3ffd92a2a26df2a4b8431c25305e21"><td class="memItemLeft" align="right" valign="top">URHO3D_DEPRECATED Scene *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_urho3_d_1_1_component.html#a1d3ffd92a2a26df2a4b8431c25305e21">GetFixedUpdateSource</a> ()</td></tr>
 <tr class="memitem:af908546af61d16a0ac497fdad2ed42f2 inherit pro_methods_class_urho3_d_1_1_component" id="r_af908546af61d16a0ac497fdad2ed42f2"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>DoAutoRemove</b> (AutoRemoveMode mode)</td></tr>
 <tr class="memdesc:af908546af61d16a0ac497fdad2ed42f2 inherit pro_methods_class_urho3_d_1_1_component"><td class="mdescLeft">&#160;</td><td class="mdescRight">Perform autoremove. Called by subclasses. Caller should keep a weak pointer to itself to check whether was actually removed, and return immediately without further member operations in that case. <br /></td></tr>
@@ -581,6 +578,8 @@ template&lt;class T&gt; </div>
 
 <p>Reimplemented from <a class="el" href="class_urho3_d_1_1_client_network_callback.html#aaab57be8bd61f4249f77c39237f3139f">Urho3D::ClientNetworkCallback</a>.</p>
 
+<p>Reimplemented in <a class="el" href="class_urho3_d_1_1_predicted_kinematic_controller_base.html#a68b862b971536a3eb11e9968b20c7615">Urho3D::PredictedKinematicControllerBase</a>.</p>
+
 </div>
 </div>
 <a id="ab2e1d1e5d1345a443b48a3da14b4d14b" name="ab2e1d1e5d1345a443b48a3da14b4d14b"></a>
@@ -612,6 +611,8 @@ template&lt;class T&gt; </div>
 
 <p>Reimplemented from <a class="el" href="class_urho3_d_1_1_server_network_callback.html#a475bbcd1ad454bca6331fe35b6a0673f">Urho3D::ServerNetworkCallback</a>.</p>
 
+<p>Reimplemented in <a class="el" href="class_urho3_d_1_1_predicted_kinematic_controller_base.html#af668a8f623cb773cbf24c8b25b91831d">Urho3D::PredictedKinematicControllerBase</a>.</p>
+
 </div>
 </div>
 <a id="a4dffbbc781c904e33fbaf2ad9b50312f" name="a4dffbbc781c904e33fbaf2ad9b50312f"></a>
@@ -641,6 +642,8 @@ template&lt;class T&gt; </div>
 <p>Implementation of <a class="el" href="class_urho3_d_1_1_network_object.html">NetworkObject</a> </p>
 
 <p>Reimplemented from <a class="el" href="class_urho3_d_1_1_network_callback.html#a0d50f3e5cc2da6bf6cc49757b3651de3">Urho3D::NetworkCallback</a>.</p>
+
+<p>Reimplemented in <a class="el" href="class_urho3_d_1_1_predicted_kinematic_controller_base.html#a69cfc14f215c0f8a1b4344ee08869347">Urho3D::PredictedKinematicControllerBase</a>.</p>
 
 </div>
 </div>
@@ -686,6 +689,37 @@ template&lt;class T&gt; </div>
 <p>Interpolate replicated state. </p>
 
 <p>Reimplemented from <a class="el" href="class_urho3_d_1_1_client_network_callback.html#af76e2c8556f0fd2646abc0903498a8ea">Urho3D::ClientNetworkCallback</a>.</p>
+
+<p>Reimplemented in <a class="el" href="class_urho3_d_1_1_predicted_kinematic_controller_base.html#a5043afeeb84fe8941840848eda635990">Urho3D::PredictedKinematicControllerBase</a>.</p>
+
+</div>
+</div>
+<a id="a2975925b224adb5dc5a68b68d5b1da87" name="a2975925b224adb5dc5a68b68d5b1da87"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2975925b224adb5dc5a68b68d5b1da87">&#9670;&#160;</a></span>OnServerFrameBegin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void <a class="el" href="class_urho3_d_1_1_base_feedback_behavior.html">Urho3D::BaseFeedbackBehavior</a>&lt; T &gt;::OnServerFrameBegin </td>
+          <td>(</td>
+          <td class="paramtype">NetworkFrame</td>          <td class="paramname"><span class="paramname"><em>serverFrame</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reimplemented in <a class="el" href="class_urho3_d_1_1_predicted_kinematic_controller_base.html#a329c01571623268daaa26f9982b776ac">Urho3D::PredictedKinematicControllerBase</a>.</p>
 
 </div>
 </div>

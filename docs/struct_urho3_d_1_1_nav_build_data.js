@@ -9,7 +9,7 @@ var struct_urho3_d_1_1_nav_build_data =
     [ "compactHeightField_", "struct_urho3_d_1_1_nav_build_data.html#a7c87fed9d9c1fbfd9b5011c2a70c315f", null ],
     [ "ctx_", "struct_urho3_d_1_1_nav_build_data.html#a084ea56a7b0ba1e1ca2d6cadafb303c4", null ],
     [ "heightField_", "struct_urho3_d_1_1_nav_build_data.html#a304c7c939dd6299aee1cee3b3bc9633d", null ],
-    [ "indices_", "struct_urho3_d_1_1_nav_build_data.html#ab714c103390c7ee5ceba13424a9ba774", null ],
+    [ "indices_", "struct_urho3_d_1_1_nav_build_data.html#a4b812780344b35ff57cb20497f1ec243", null ],
     [ "navAreas_", "struct_urho3_d_1_1_nav_build_data.html#adb1b37dc2eb8a24c9d2cd1e49349d395", null ],
     [ "offMeshAreas_", "struct_urho3_d_1_1_nav_build_data.html#a0738dcee7707b3fcdf0c86109351ef61", null ],
     [ "offMeshDir_", "struct_urho3_d_1_1_nav_build_data.html#a19bfebcafa5145ab0b0705bb3029faff", null ],

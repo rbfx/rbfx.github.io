@@ -71,7 +71,6 @@ var class_urho3_d_1_1_physics_world2_d =
     [ "physicsStepping_", "class_urho3_d_1_1_physics_world2_d.html#a9e36eaa5aac2e10b520ed9201f1db5e6", null ],
     [ "positionIterations_", "class_urho3_d_1_1_physics_world2_d.html#a3ac8206efce948d14e538c2b2f8544e7", null ],
     [ "rigidBodies_", "class_urho3_d_1_1_physics_world2_d.html#a0ad397b7be342bb95618111c7242fc41", null ],
-    [ "scene_", "class_urho3_d_1_1_physics_world2_d.html#aec4ef3c6852d2f811b1f1a595d75c273", null ],
     [ "updateEnabled_", "class_urho3_d_1_1_physics_world2_d.html#ac37ffd1f4f0441242059dce75e22d374", null ],
     [ "velocityIterations_", "class_urho3_d_1_1_physics_world2_d.html#ac01ab9f324ffd5c30536773964d3128e", null ],
     [ "world_", "class_urho3_d_1_1_physics_world2_d.html#a72c49c2e894f26203d3a59f7f98455d5", null ]
