@@ -1990,7 +1990,9 @@ var hierarchy =
     [ "Urho3D::GenerateWorldSpaceTracksTransformer::TransformerParams", "struct_urho3_d_1_1_generate_world_space_tracks_transformer_1_1_transformer_params.html", null ],
     [ "Urho3D::RetargetAnimationsTransformer::TransformerParams", "struct_urho3_d_1_1_retarget_animations_transformer_1_1_transformer_params.html", null ],
     [ "Urho3D::TransformGizmo", "class_urho3_d_1_1_transform_gizmo.html", null ],
-    [ "Urho3D::TransformNodesGizmo", "class_urho3_d_1_1_transform_nodes_gizmo.html", null ],
+    [ "Urho3D::TransformTarget", "class_urho3_d_1_1_transform_target.html", [
+      [ "Urho3D::TransformNodesGizmo", "class_urho3_d_1_1_transform_nodes_gizmo.html", null ]
+    ] ],
     [ "Urho3D::AssetTransformerHierarchy::TreeNode", "struct_urho3_d_1_1_asset_transformer_hierarchy_1_1_tree_node.html", null ],
     [ "ea::true_type", null, [
       [ "Urho3D::TupleHasType< T, ea::tuple< T, Types... > >", "struct_urho3_d_1_1_tuple_has_type_3_01_t_00_01ea_1_1tuple_3_01_t_00_01_types_8_8_8_01_4_01_4.html", null ]

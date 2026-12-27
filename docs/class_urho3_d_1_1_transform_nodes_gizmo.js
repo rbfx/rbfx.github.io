@@ -1,4 +1,5 @@
 var class_urho3_d_1_1_transform_nodes_gizmo =
 [
-    [ "Manipulate", "class_urho3_d_1_1_transform_nodes_gizmo.html#a17157b237b7aaa7e50e542f54f0723d4", null ]
+    [ "GetWorldTransform", "class_urho3_d_1_1_transform_nodes_gizmo.html#a50301e7043dd046c91308598b7aac2ea", null ],
+    [ "Translate", "class_urho3_d_1_1_transform_nodes_gizmo.html#a39ed2dfcf962e7e0691b6013e307fbe6", null ]
 ];

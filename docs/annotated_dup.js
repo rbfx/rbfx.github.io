@@ -996,6 +996,7 @@ var annotated_dup =
       [ "SphericalHarmonicsGenerator", "class_urho3_d_1_1_spherical_harmonics_generator.html", null ],
       [ "TextureCubeInspectorWidget", "class_urho3_d_1_1_texture_cube_inspector_widget.html", null ],
       [ "TransformGizmo", "class_urho3_d_1_1_transform_gizmo.html", "class_urho3_d_1_1_transform_gizmo" ],
+      [ "TransformTarget", "class_urho3_d_1_1_transform_target.html", "class_urho3_d_1_1_transform_target" ],
       [ "TransformNodesGizmo", "class_urho3_d_1_1_transform_nodes_gizmo.html", "class_urho3_d_1_1_transform_nodes_gizmo" ],
       [ "BorderImage", "class_urho3_d_1_1_border_image.html", "class_urho3_d_1_1_border_image" ],
       [ "Button", "class_urho3_d_1_1_button.html", "class_urho3_d_1_1_button" ],
